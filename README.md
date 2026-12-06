@@ -4,7 +4,9 @@ Play *Bunny Must Die! Chelsea and the 7 Devils* with shuffled items and entrance
 
 ## Start here
 
-Download the [Windows release](https://bunny.onbreak.fyi/), extract the entire ZIP, and open **Bunny Must Randomize v1.0.1.exe**. Select your installed copy of the supported Steam release and click **Validate Folder**. Requires 64-bit Windows 10 or 11.
+Download the [Windows release](https://bunny.onbreak.fyi/), extract the entire ZIP, and open **Bunny Must Randomize v1.0.exe**. Select your installed copy of the supported Steam release and click **Validate Folder**. Requires 64-bit Windows 10 or 11.
+
+On first use, the launcher reads the rooms from your Steam installation. On Windows, the private game copy, room cache, generated maps and saves live under %LOCALAPPDATA%/Bunny Must Randomize, in a directory specific to this launcher location. When updating in place, the launcher copies an existing Data folder there on first start and preserves the original as a backup.
 
 **Which edition do I need?** This integration supports Platine Dispositif’s Windows game as published by Rockin’ Android on Steam (app 250660). It went on sale in September 2013 and was retired from the Steam store on July 31, 2019. Existing Steam owners can reinstall it from their library. The launcher checks the executable for this edition. [Publisher’s release and retirement announcements](https://store.steampowered.com/oldnews/?appids=250660&feed=steam_community_announcements)
 

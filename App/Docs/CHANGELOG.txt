@@ -1,7 +1,5 @@
-1.0.1
-- Extract and verify room data from the selected Steam installation. The Windows download no longer includes game room files.
-
 1.0 public release
+- Extract and verify room data from the selected Steam installation. The Windows download no longer includes game room files.
 - Renamed the launcher, removed the example YAML, and made Normal weapons the default for new Archipelago settings.
 
 1.8.27

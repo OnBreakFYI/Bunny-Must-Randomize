@@ -1,7 +1,7 @@
 """Build the clean portable ZIP from a compiled launcher and prepared runtime.
 
-python native_source/package_windows.py --exe "Bunny Must Randomize v1.0.1.exe" \
-    --python-runtime private-runtime-folder --output Bunny_Must_Randomize_v1.0.1.zip
+python native_source/package_windows.py --exe "Bunny Must Randomize v1.0.exe" \
+    --python-runtime private-runtime-folder --output Bunny_Must_Randomize_v1.0.zip
 """
 import argparse
 import ast

@@ -1,15 +1,17 @@
 # Bunny Must Die! Archipelago setup
 
-For APWorld v1.0 and Bunny Must Randomize v1.0.1 on 64-bit Windows 10/11.
+For APWorld v1.0 and Bunny Must Randomize v1.0 on 64-bit Windows 10/11.
 Generation and connections are tested with Archipelago 0.6.7. You need your
 own installed copy of the supported old Steam release of Bunny Must Die!
 The launcher validates its executable; other releases are not interchangeable.
 
+On first use, the launcher reads the rooms from your Steam installation. On Windows, the private game copy, room cache, generated maps and saves live under %LOCALAPPDATA%/Bunny Must Randomize, in a directory specific to this launcher location. When updating in place, the launcher copies an existing Data folder there on first start and preserves the original as a backup.
+
 ## Install the client and APWorld
 
 1. Extract the entire client ZIP into a writable folder. Keep `App` beside
-   `Bunny Must Randomize v1.0.1.exe`. The private Python runtime is included.
-2. Open `Bunny Must Randomize v1.0.1.exe`, browse to your original game folder, and select
+   `Bunny Must Randomize v1.0.exe`. The private Python runtime is included.
+2. Open `Bunny Must Randomize v1.0.exe`, browse to your original game folder, and select
    **Validate Folder**. The launcher creates its own runtime copy.
 3. Open Archipelago's launcher, choose **Install APWorld**, and select
    `APWorld/bunny_must_die.apworld`. Keep one installed Bunny world, with that

@@ -10,8 +10,9 @@ ROOT = Path(__file__).resolve().parent
 os.chdir(ROOT)
 sys.path.insert(0,str(ROOT))
 try:
-    from install_layout import layout
-    _, DATA = layout(ROOT)
+    from install_layout import layout, import_portable_data
+    install, DATA = layout(ROOT)
+    import_portable_data(install, DATA)
     for name,folder in (('TCL_LIBRARY','tcl8.6'),('TK_LIBRARY','tk8.6')):
         path=ROOT/'Python'/'tcl'/folder
         if path.is_dir():os.environ[name]=str(path)
@@ -20,7 +21,7 @@ try:
 except Exception as exc:
     import ctypes
     ctypes.windll.user32.MessageBoxW(None,str(exc)+'\nExtract the complete ZIP into a writable folder, '
-                                   'with App beside Bunny Must Randomize v1.0.1.exe. Keep your existing Data folder.',
+                                   'with App beside Bunny Must Randomize v1.0.exe. Keep your existing Data folder.',
                                    'Bunny Must Die Randomizer',0x10)
     raise SystemExit(1)
 sys.stdout = sys.stderr = stream
@@ -38,7 +39,7 @@ try:
     import BMD_Randomizer as app
     if not all(path.exists() for path in (app.MAPPING_PATH,app.ASSET_DIR/'map-sha256.txt')):
         raise FileNotFoundError('Required game-mapping assets are missing. Extract the complete client ZIP again, '
-                                'keeping App beside Bunny Must Randomize v1.0.1.exe and preserving your Data folder.')
+                                'keeping App beside Bunny Must Randomize v1.0.exe and preserving your Data folder.')
     app.Launcher().mainloop()
 except Exception:
     error(*sys.exc_info())

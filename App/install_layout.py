@@ -1,6 +1,9 @@
 """Portable package paths and conservative migration from the old flat layout."""
 from pathlib import Path
 import shutil
+import hashlib
+import os
+import tempfile
 
 LEGACY_APP = ('BMD_Randomizer.py','ap_client.py','ap_names.py','ap_offline.py','ap_session.py',
               'ap_transport.py','game_notifications.py','native_ap.py','native_code.py',
@@ -14,9 +17,30 @@ LEGACY_APP = ('BMD_Randomizer.py','ap_client.py','ap_names.py','ap_offline.py','
 def layout(source):
     app = Path(source).resolve()
     portable = app.name == 'App' and any((app.parent/name).is_file() for name in
-                                         ('Bunny Must Randomize v1.0.1.exe', 'Bunny Must Randomize v1.0.exe', 'BMD_Randomizer.exe'))
+                                         ('Bunny Must Randomize v1.0.exe', 'BMD_Randomizer.exe'))
     install = app.parent if portable else app
-    return install, install/'Data' if portable else install
+    user_root = Path(os.environ.get('LOCALAPPDATA') or Path.home() / '.local' / 'share')
+    key = hashlib.sha256(os.fsencode(os.path.normcase(str(install)))).hexdigest()[:20]
+    return install, user_root / 'Bunny Must Randomize' / key / 'Data'
+
+
+def import_portable_data(install, data):
+    """Initialize the external working directory exactly once, preserving old saves."""
+    if data.exists():
+        return
+    data.parent.mkdir(parents=True, exist_ok=True)
+    previous = install / 'Data'
+    with tempfile.TemporaryDirectory(dir=data.parent) as temp:
+        staged = Path(temp) / 'Data'
+        if previous.is_dir():
+            shutil.copytree(previous, staged)
+        else:
+            staged.mkdir()
+        try:
+            staged.rename(data)
+        except OSError:
+            if not data.is_dir():
+                raise
 
 
 def migrate_legacy(install, data):

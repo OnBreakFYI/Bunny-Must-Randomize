@@ -19,7 +19,7 @@ from launcher_widgets import seed_row, option_row, status_line
 from tkinter import filedialog, messagebox, ttk
 
 APP_NAME = "Bunny Must Randomize"
-VERSION = "1.0.1"
+VERSION = "1.0"
 APWORLD_VERSION = "1.0.0"
 TESTED_AP_VERSION = "0.6.7"
 SUPPORTED_EXE_SHA256 = "ec7e58bb26c4312ef7e9ea196e5026e3e46b51add4e5a02355267bb542b5a5a9"
