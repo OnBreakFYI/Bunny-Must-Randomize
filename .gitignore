@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+/Data/
+/App/Data/
+/App/Runtime/
+/App/Python/
+/App/assets/maps/
+/APWorld/*.apworld
+/*.exe
+/*.zip

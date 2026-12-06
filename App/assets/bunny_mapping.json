@@ -1,0 +1,3032 @@
+[
+  {
+    "location_id": 11000,
+    "gamemode": 0,
+    "location_name": "(Bunny) Running Sandals",
+    "region": "Devil's Dump",
+    "room_id": 6,
+    "category": "item",
+    "item_index": 0,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11001,
+    "gamemode": 0,
+    "location_name": "(Bunny) Doctor N's Strange Shoes",
+    "region": "Fool's Forest",
+    "room_id": 22,
+    "category": "item",
+    "item_index": 1,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11002,
+    "gamemode": 0,
+    "location_name": "(Bunny) Hyper Heels",
+    "region": "Fool's Forest",
+    "room_id": 14,
+    "category": "item",
+    "item_index": 2,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11003,
+    "gamemode": 0,
+    "location_name": "(Bunny) Dynamite Body",
+    "region": "Fool's Forest",
+    "room_id": 21,
+    "category": "item",
+    "item_index": 3,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11004,
+    "gamemode": 0,
+    "location_name": "(Bunny) Blazing Orb",
+    "region": "Devil's Dump",
+    "room_id": 10,
+    "category": "item",
+    "item_index": 4,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11005,
+    "gamemode": 0,
+    "location_name": "(Bunny) Abyss Orb",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 33,
+    "category": "item",
+    "item_index": 5,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11006,
+    "gamemode": 0,
+    "location_name": "(Bunny) Verdant Orb",
+    "region": "Jade Tower",
+    "room_id": 70,
+    "category": "item",
+    "item_index": 6,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11007,
+    "gamemode": 0,
+    "location_name": "(Bunny) Storm Orb",
+    "region": "Dark King's Lair",
+    "room_id": 59,
+    "category": "item",
+    "item_index": 7,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11008,
+    "gamemode": 0,
+    "location_name": "(Bunny) Gears of the Past",
+    "region": "Devil's Dump",
+    "room_id": 0,
+    "category": "item",
+    "item_index": 8,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11009,
+    "gamemode": 0,
+    "location_name": "(Bunny) Empty Vessel 01",
+    "region": "Devil's Dump",
+    "room_id": 1,
+    "category": "item",
+    "item_index": 12,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11010,
+    "gamemode": 0,
+    "location_name": "(Bunny) Empty Vessel 02",
+    "region": "Fool's Forest",
+    "room_id": 17,
+    "category": "item",
+    "item_index": 13,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11011,
+    "gamemode": 0,
+    "location_name": "(Bunny) Empty Vessel 03",
+    "region": "Fool's Forest",
+    "room_id": 13,
+    "category": "item",
+    "item_index": 14,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11012,
+    "gamemode": 0,
+    "location_name": "(Bunny) Empty Vessel 04",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 27,
+    "category": "item",
+    "item_index": 15,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11013,
+    "gamemode": 0,
+    "location_name": "(Bunny) Empty Vessel 05",
+    "region": "Foolish God's Church",
+    "room_id": 40,
+    "category": "item",
+    "item_index": 16,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11014,
+    "gamemode": 0,
+    "location_name": "(Bunny) Empty Vessel 06",
+    "region": "Foolish God's Church",
+    "room_id": 46,
+    "category": "item",
+    "item_index": 17,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11015,
+    "gamemode": 0,
+    "location_name": "(Bunny) Empty Vessel 07",
+    "region": "Dark King's Lair",
+    "room_id": 51,
+    "category": "item",
+    "item_index": 18,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11016,
+    "gamemode": 0,
+    "location_name": "(Bunny) Empty Vessel 08",
+    "region": "Dark King's Lair",
+    "room_id": 58,
+    "category": "item",
+    "item_index": 19,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11017,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 01",
+    "region": "Devil's Dump",
+    "room_id": 2,
+    "category": "item",
+    "item_index": 22,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11018,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 02",
+    "region": "Fool's Forest",
+    "room_id": 15,
+    "category": "item",
+    "item_index": 23,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11019,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 03",
+    "region": "Dark King's Lair",
+    "room_id": 49,
+    "category": "item",
+    "item_index": 24,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11020,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 04",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 31,
+    "category": "item",
+    "item_index": 25,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11021,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 05",
+    "region": "Septentrion",
+    "room_id": 36,
+    "category": "item",
+    "item_index": 26,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11022,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 06",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 37,
+    "category": "item",
+    "item_index": 27,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11023,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 07",
+    "region": "Foolish God's Church",
+    "room_id": 42,
+    "category": "item",
+    "item_index": 28,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11024,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 08",
+    "region": "Jade Tower",
+    "room_id": 71,
+    "category": "item",
+    "item_index": 29,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11025,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 09",
+    "region": "Septentrion",
+    "room_id": 76,
+    "category": "item",
+    "item_index": 30,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11026,
+    "gamemode": 0,
+    "location_name": "(Bunny) Yellow Powder 10",
+    "region": "Devil's Dump",
+    "room_id": 11,
+    "category": "item",
+    "item_index": 31,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11027,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 01",
+    "region": "Devil's Dump",
+    "room_id": 2,
+    "category": "item",
+    "item_index": 40,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11028,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 02",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 26,
+    "category": "item",
+    "item_index": 41,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11029,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 03",
+    "region": "Fool's Forest",
+    "room_id": 18,
+    "category": "item",
+    "item_index": 42,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11030,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 04",
+    "region": "Fool's Forest",
+    "room_id": 23,
+    "category": "item",
+    "item_index": 43,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11031,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 05",
+    "region": "Jade Tower",
+    "room_id": 64,
+    "category": "item",
+    "item_index": 44,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11032,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 06",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 25,
+    "category": "item",
+    "item_index": 45,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11033,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 07",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 24,
+    "category": "item",
+    "item_index": 46,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11034,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 08",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 29,
+    "category": "item",
+    "item_index": 47,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11035,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 09",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 35,
+    "category": "item",
+    "item_index": 48,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11036,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 10",
+    "region": "Dark King's Lair",
+    "room_id": 50,
+    "category": "item",
+    "item_index": 49,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11037,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 11",
+    "region": "Dark King's Lair",
+    "room_id": 54,
+    "category": "item",
+    "item_index": 50,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11038,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 12",
+    "region": "Dark King's Lair",
+    "room_id": 57,
+    "category": "item",
+    "item_index": 51,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11039,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 13",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 31,
+    "category": "item",
+    "item_index": 52,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11040,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 14",
+    "region": "Foolish God's Church",
+    "room_id": 39,
+    "category": "item",
+    "item_index": 53,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11041,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 15",
+    "region": "Fool's Forest",
+    "room_id": 85,
+    "category": "item",
+    "item_index": 54,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11042,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 16",
+    "region": "Dark King's Lair",
+    "room_id": 60,
+    "category": "item",
+    "item_index": 55,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11043,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 17",
+    "region": "Jade Tower",
+    "room_id": 62,
+    "category": "item",
+    "item_index": 56,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11044,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 18",
+    "region": "Foolish God's Church",
+    "room_id": 41,
+    "category": "item",
+    "item_index": 57,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11045,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 19",
+    "region": "Septentrion",
+    "room_id": 83,
+    "category": "item",
+    "item_index": 58,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11046,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 20",
+    "region": "Septentrion",
+    "room_id": 84,
+    "category": "item",
+    "item_index": 59,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11047,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 21",
+    "region": "Dark King's Lair",
+    "room_id": 52,
+    "category": "item",
+    "item_index": 60,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11048,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 22",
+    "region": "Dark King's Lair",
+    "room_id": 80,
+    "category": "item",
+    "item_index": 61,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11049,
+    "gamemode": 0,
+    "location_name": "(Bunny) Bunny Doll 23",
+    "region": "Fool's Forest",
+    "room_id": 16,
+    "category": "item",
+    "item_index": 62,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11050,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Ladder",
+    "region": "Devil's Dump",
+    "room_id": 6,
+    "category": "item",
+    "item_index": 0,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11051,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Grenade",
+    "region": "Dark King's Lair",
+    "room_id": 58,
+    "category": "item",
+    "item_index": 1,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11052,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Safety Boots",
+    "region": "Fool's Forest",
+    "room_id": 22,
+    "category": "item",
+    "item_index": 2,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11053,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Eye of Truth",
+    "region": "Fool's Forest",
+    "room_id": 15,
+    "category": "item",
+    "item_index": 3,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11054,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Astral Pinwheel",
+    "region": "Dark King's Lair",
+    "room_id": 49,
+    "category": "item",
+    "item_index": 4,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11055,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Strange Will",
+    "region": "Fool's Forest",
+    "room_id": 21,
+    "category": "item",
+    "item_index": 5,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11056,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Wrath of the Gods",
+    "region": "Jade Tower",
+    "room_id": 70,
+    "category": "item",
+    "item_index": 6,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11057,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Vermillion Lord",
+    "region": "Foolish God's Church",
+    "room_id": 14,
+    "category": "item",
+    "item_index": 7,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11058,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Empty Vessel 01",
+    "region": "Devil's Dump",
+    "room_id": 0,
+    "category": "item",
+    "item_index": 12,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11059,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Empty Vessel 02",
+    "region": "Devil's Dump",
+    "room_id": 85,
+    "category": "item",
+    "item_index": 13,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11060,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Empty Vessel 03",
+    "region": "Foolish God's Church",
+    "room_id": 46,
+    "category": "item",
+    "item_index": 14,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11061,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Empty Vessel 04",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 37,
+    "category": "item",
+    "item_index": 15,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11062,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Empty Vessel 05",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 31,
+    "category": "item",
+    "item_index": 16,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11063,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Empty Vessel 06",
+    "region": "Fool's Forest",
+    "room_id": 17,
+    "category": "item",
+    "item_index": 17,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11064,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Empty Vessel 07",
+    "region": "Foolish God's Church",
+    "room_id": 39,
+    "category": "item",
+    "item_index": 18,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11065,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Empty Vessel 08",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 24,
+    "category": "item",
+    "item_index": 19,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11066,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 01",
+    "region": "Devil's Dump",
+    "room_id": 2,
+    "category": "item",
+    "item_index": 22,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11067,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 02",
+    "region": "Devil's Dump",
+    "room_id": 11,
+    "category": "item",
+    "item_index": 23,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11068,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 03",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 33,
+    "category": "item",
+    "item_index": 24,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11069,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 04",
+    "region": "Fool's Forest",
+    "room_id": 13,
+    "category": "item",
+    "item_index": 25,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11070,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 05",
+    "region": "Fool's Forest",
+    "room_id": 18,
+    "category": "item",
+    "item_index": 26,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11071,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 06",
+    "region": "Jade Tower",
+    "room_id": 64,
+    "category": "item",
+    "item_index": 27,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11072,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 07",
+    "region": "Fool's Forest",
+    "room_id": 23,
+    "category": "item",
+    "item_index": 28,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11073,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 08",
+    "region": "Dark King's Lair",
+    "room_id": 59,
+    "category": "item",
+    "item_index": 29,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11074,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 09",
+    "region": "Septentrion",
+    "room_id": 36,
+    "category": "item",
+    "item_index": 30,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11075,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Golden Soul Bead 10",
+    "region": "Foolish God's Church",
+    "room_id": 40,
+    "category": "item",
+    "item_index": 31,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11076,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 01",
+    "region": "Devil's Dump",
+    "room_id": 2,
+    "category": "item",
+    "item_index": 40,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11077,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 02",
+    "region": "Devil's Dump",
+    "room_id": 1,
+    "category": "item",
+    "item_index": 41,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11078,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 03",
+    "region": "Jade Tower",
+    "room_id": 60,
+    "category": "item",
+    "item_index": 42,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11079,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 04",
+    "region": "Dark King's Lair",
+    "room_id": 51,
+    "category": "item",
+    "item_index": 43,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11080,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 05",
+    "region": "Jade Tower",
+    "room_id": 71,
+    "category": "item",
+    "item_index": 44,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11081,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 06",
+    "region": "Jade Tower",
+    "room_id": 27,
+    "category": "item",
+    "item_index": 45,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11082,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 07",
+    "region": "Jade Tower",
+    "room_id": 62,
+    "category": "item",
+    "item_index": 46,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11083,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 08",
+    "region": "Jade Tower",
+    "room_id": 66,
+    "category": "item",
+    "item_index": 47,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11084,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 09",
+    "region": "Dark King's Lair",
+    "room_id": 52,
+    "category": "item",
+    "item_index": 48,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11085,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 10",
+    "region": "Dark King's Lair",
+    "room_id": 86,
+    "category": "item",
+    "item_index": 49,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11086,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 11",
+    "region": "Septentrion",
+    "room_id": 73,
+    "category": "item",
+    "item_index": 50,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11087,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 12",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 34,
+    "category": "item",
+    "item_index": 51,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11088,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 13",
+    "region": "Septentrion",
+    "room_id": 75,
+    "category": "item",
+    "item_index": 52,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11089,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 14",
+    "region": "Foolish God's Church",
+    "room_id": 45,
+    "category": "item",
+    "item_index": 53,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11090,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 15",
+    "region": "Fool's Forest",
+    "room_id": 12,
+    "category": "item",
+    "item_index": 54,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11091,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 16",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 26,
+    "category": "item",
+    "item_index": 55,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11092,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 17",
+    "region": "Dark King's Lair",
+    "room_id": 55,
+    "category": "item",
+    "item_index": 56,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11093,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 18",
+    "region": "Septentrion",
+    "room_id": 74,
+    "category": "item",
+    "item_index": 57,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11094,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 19",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 25,
+    "category": "item",
+    "item_index": 58,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11095,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Elixer 20",
+    "region": "Devil's Dump",
+    "room_id": 3,
+    "category": "item",
+    "item_index": 59,
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11096,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Blazing Orb",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 26,
+    "category": "item",
+    "item_index": 64,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11097,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Abyss Orb",
+    "region": "Devil's Dump",
+    "room_id": 10,
+    "category": "item",
+    "item_index": 65,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11098,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Verdant Orb",
+    "region": "Septentrion",
+    "room_id": 76,
+    "category": "item",
+    "item_index": 66,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11099,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Storm Orb",
+    "region": "Foolish God's Church",
+    "room_id": 42,
+    "category": "item",
+    "item_index": 67,
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11100,
+    "gamemode": 0,
+    "location_name": "(Bunny) Sylph Shooter",
+    "region": "Various",
+    "room_id": "Various",
+    "category": "weapon",
+    "item_index": 32,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11101,
+    "gamemode": 0,
+    "location_name": "(Bunny) Spike Hammer",
+    "region": "Various",
+    "room_id": "Various",
+    "category": "weapon",
+    "item_index": 33,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11102,
+    "gamemode": 0,
+    "location_name": "(Bunny) Light Sword",
+    "region": "Various",
+    "room_id": "Various",
+    "category": "weapon",
+    "item_index": 34,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11103,
+    "gamemode": 0,
+    "location_name": "(Bunny) Black Wing",
+    "region": "Various",
+    "room_id": "Various",
+    "category": "weapon",
+    "item_index": 35,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11104,
+    "gamemode": 0,
+    "location_name": "(Bunny) Roppongi Missles",
+    "region": "Various",
+    "room_id": "Various",
+    "category": "weapon",
+    "item_index": 36,
+    "progression_hint": "useful"
+  },
+  {
+    "location_id": 11105,
+    "gamemode": 0,
+    "location_name": "(Bunny) El Bobonboi",
+    "region": "Devil's Dump",
+    "room_id": 5,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11106,
+    "gamemode": 0,
+    "location_name": "(Bunny) Pure Aahaah",
+    "region": "Devil's Dump",
+    "room_id": 9,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11107,
+    "gamemode": 0,
+    "location_name": "(Bunny) Moon Shadow Endymion",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 29,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11108,
+    "gamemode": 0,
+    "location_name": "(Bunny) Nuko do Maron",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 30,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11109,
+    "gamemode": 0,
+    "location_name": "(Bunny) Selene Millfall",
+    "region": "Foolish God's Church",
+    "room_id": 43,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11110,
+    "gamemode": 0,
+    "location_name": "(Bunny) Baron Bramdeau",
+    "region": "Foolish God's Church",
+    "room_id": 44,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11111,
+    "gamemode": 0,
+    "location_name": "(Bunny) Pope Cucurbita",
+    "region": "Jade Tower",
+    "room_id": 63,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11112,
+    "gamemode": 0,
+    "location_name": "(Bunny) Lord Pumpkish",
+    "region": "Jade Tower",
+    "room_id": 65,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11113,
+    "gamemode": 0,
+    "location_name": "(Bunny) Choker Joker",
+    "region": "Jade Tower",
+    "room_id": 67,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11114,
+    "gamemode": 0,
+    "location_name": "(Bunny) Halloween Alice",
+    "region": "Jade Tower",
+    "room_id": 69,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11115,
+    "gamemode": 0,
+    "location_name": "(Bunny) Chelsea Mamanaju",
+    "region": "Septentrion",
+    "room_id": 79,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11116,
+    "gamemode": 1,
+    "location_name": "(Chelsea) El Bobonboi",
+    "region": "Devil's Dump",
+    "room_id": 5,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11117,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Pure Aahaah",
+    "region": "Devil's Dump",
+    "room_id": 9,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11118,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Moon Shadow Endymion",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 29,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11119,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Nuko do Maron",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 30,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11120,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Selene Millfall",
+    "region": "Foolish God's Church",
+    "room_id": 43,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11121,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Baron Bramdeau",
+    "region": "Foolish God's Church",
+    "room_id": 44,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11122,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Eyes of Thirteen Sages",
+    "region": "Dark King's Lair",
+    "room_id": 56,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11123,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Pope Cucurbita",
+    "region": "Jade Tower",
+    "room_id": 63,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11124,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Lord Pumpkish",
+    "region": "Jade Tower",
+    "room_id": 65,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11125,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Choker Joker",
+    "region": "Jade Tower",
+    "room_id": 67,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11126,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Halloween Alice",
+    "region": "Jade Tower",
+    "room_id": 69,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11127,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Force Gear",
+    "region": "Septentrion",
+    "room_id": 79,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11128,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Bunny Honeywhite",
+    "region": "Septentrion",
+    "room_id": 79,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11129,
+    "gamemode": 1,
+    "location_name": "(Chelsea) DeChronus",
+    "region": "Septentrion",
+    "room_id": 82,
+    "category": "boss",
+    "item_index": "N/A",
+    "progression_hint": "progression"
+  },
+  {
+    "location_id": 11200,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 00",
+    "region": "Devil's Dump",
+    "room_id": 0,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11201,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 01",
+    "region": "Devil's Dump",
+    "room_id": 1,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11202,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 02",
+    "region": "Devil's Dump",
+    "room_id": 2,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11203,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 03",
+    "region": "Devil's Dump",
+    "room_id": 3,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11204,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 04",
+    "region": "Devil's Dump",
+    "room_id": 4,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11205,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 05",
+    "region": "Devil's Dump",
+    "room_id": 5,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11206,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 06",
+    "region": "Devil's Dump",
+    "room_id": 6,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11207,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 07",
+    "region": "Devil's Dump",
+    "room_id": 7,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11208,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 08",
+    "region": "Devil's Dump",
+    "room_id": 8,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11209,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 09",
+    "region": "Devil's Dump",
+    "room_id": 9,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11210,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 10",
+    "region": "Devil's Dump",
+    "room_id": 10,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11211,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 11",
+    "region": "Devil's Dump",
+    "room_id": 11,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11212,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 12",
+    "region": "Fool's Forest",
+    "room_id": 12,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11213,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 13",
+    "region": "Fool's Forest",
+    "room_id": 13,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11214,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 14",
+    "region": "Fool's Forest",
+    "room_id": 14,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11215,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 15",
+    "region": "Fool's Forest",
+    "room_id": 15,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11216,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 16",
+    "region": "Fool's Forest",
+    "room_id": 16,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11217,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 17",
+    "region": "Fool's Forest",
+    "room_id": 17,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11218,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 18",
+    "region": "Fool's Forest",
+    "room_id": 18,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11219,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 19",
+    "region": "Fool's Forest",
+    "room_id": 19,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11220,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 20",
+    "region": "Fool's Forest",
+    "room_id": 20,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11221,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 21",
+    "region": "Fool's Forest",
+    "room_id": 21,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11222,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 22",
+    "region": "Fool's Forest",
+    "room_id": 22,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11223,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 23",
+    "region": "Fool's Forest",
+    "room_id": 23,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11224,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 24",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 24,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11225,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 25",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 25,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11226,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 26",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 26,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11227,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 27",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 27,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11228,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 28",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 28,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11229,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 29",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 29,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11230,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 30",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 30,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11231,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 31",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 31,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11232,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 32",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 32,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11233,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 33",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 33,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11234,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 34",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 34,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11235,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 35",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 35,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11236,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 36",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 36,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11237,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 37",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 37,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11238,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 38",
+    "region": "Foolish God's Church",
+    "room_id": 38,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11239,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 39",
+    "region": "Foolish God's Church",
+    "room_id": 39,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11240,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 40",
+    "region": "Foolish God's Church",
+    "room_id": 40,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11241,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 41",
+    "region": "Foolish God's Church",
+    "room_id": 41,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11242,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 42",
+    "region": "Foolish God's Church",
+    "room_id": 42,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11243,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 43",
+    "region": "Foolish God's Church",
+    "room_id": 43,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11244,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 44",
+    "region": "Foolish God's Church",
+    "room_id": 44,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11245,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 45",
+    "region": "Foolish God's Church",
+    "room_id": 45,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11246,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 46",
+    "region": "Foolish God's Church",
+    "room_id": 46,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11247,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 47",
+    "region": "Dark King's Lair",
+    "room_id": 47,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11248,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 48",
+    "region": "Dark King's Lair",
+    "room_id": 48,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11249,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 49",
+    "region": "Dark King's Lair",
+    "room_id": 49,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11250,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 50",
+    "region": "Dark King's Lair",
+    "room_id": 50,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11251,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 51",
+    "region": "Dark King's Lair",
+    "room_id": 51,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11252,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 52",
+    "region": "Dark King's Lair",
+    "room_id": 52,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11253,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 53",
+    "region": "Dark King's Lair",
+    "room_id": 53,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11254,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 54",
+    "region": "Dark King's Lair",
+    "room_id": 54,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11255,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 55",
+    "region": "Dark King's Lair",
+    "room_id": 55,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11256,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 56",
+    "region": "Dark King's Lair",
+    "room_id": 56,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11257,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 57",
+    "region": "Dark King's Lair",
+    "room_id": 57,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11258,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 58",
+    "region": "Dark King's Lair",
+    "room_id": 58,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11259,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 59",
+    "region": "Dark King's Lair",
+    "room_id": 59,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11260,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 60",
+    "region": "Dark King's Lair",
+    "room_id": 60,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11261,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 61",
+    "region": "Jade Tower",
+    "room_id": 61,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11262,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 62",
+    "region": "Jade Tower",
+    "room_id": 62,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11263,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 63",
+    "region": "Jade Tower",
+    "room_id": 63,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11264,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 64",
+    "region": "Jade Tower",
+    "room_id": 64,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11265,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 65",
+    "region": "Jade Tower",
+    "room_id": 65,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11266,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 66",
+    "region": "Jade Tower",
+    "room_id": 66,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11267,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 67",
+    "region": "Jade Tower",
+    "room_id": 67,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11268,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 68",
+    "region": "Jade Tower",
+    "room_id": 68,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11269,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 69",
+    "region": "Jade Tower",
+    "room_id": 69,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11270,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 70",
+    "region": "Jade Tower",
+    "room_id": 70,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11271,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 71",
+    "region": "Jade Tower",
+    "room_id": 71,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11272,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 72",
+    "region": "Septentrion",
+    "room_id": 72,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11273,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 73",
+    "region": "Septentrion",
+    "room_id": 73,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11274,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 74",
+    "region": "Septentrion",
+    "room_id": 74,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11275,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 75",
+    "region": "Septentrion",
+    "room_id": 75,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11276,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 76",
+    "region": "Septentrion",
+    "room_id": 76,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11277,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 77",
+    "region": "Septentrion",
+    "room_id": 77,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11278,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 78",
+    "region": "Septentrion",
+    "room_id": 78,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11279,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 79",
+    "region": "Septentrion",
+    "room_id": 79,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11280,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 80",
+    "region": "Dark King's Lair",
+    "room_id": 80,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11281,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 81",
+    "region": "Dark King's Lair",
+    "room_id": 81,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11282,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 82",
+    "region": "Septentrion",
+    "room_id": 82,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11283,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 83",
+    "region": "Septentrion",
+    "room_id": 83,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11284,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 84",
+    "region": "Septentrion",
+    "room_id": 84,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11285,
+    "gamemode": 0,
+    "location_name": "(Bunny) Room 85",
+    "region": "Fool's Forest",
+    "room_id": 85,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11300,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 00",
+    "region": "Devil's Dump",
+    "room_id": 0,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11301,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 01",
+    "region": "Devil's Dump",
+    "room_id": 1,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11302,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 02",
+    "region": "Devil's Dump",
+    "room_id": 2,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11303,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 03",
+    "region": "Devil's Dump",
+    "room_id": 3,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11304,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 04",
+    "region": "Devil's Dump",
+    "room_id": 4,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11305,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 05",
+    "region": "Devil's Dump",
+    "room_id": 5,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11306,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 06",
+    "region": "Devil's Dump",
+    "room_id": 6,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11307,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 07",
+    "region": "Devil's Dump",
+    "room_id": 7,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11308,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 08",
+    "region": "Devil's Dump",
+    "room_id": 8,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11309,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 09",
+    "region": "Devil's Dump",
+    "room_id": 9,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11310,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 10",
+    "region": "Devil's Dump",
+    "room_id": 10,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11311,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 11",
+    "region": "Devil's Dump",
+    "room_id": 11,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11312,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 12",
+    "region": "Fool's Forest",
+    "room_id": 12,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11313,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 13",
+    "region": "Fool's Forest",
+    "room_id": 13,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11314,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 14",
+    "region": "Foolish God's Church",
+    "room_id": 14,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11315,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 15",
+    "region": "Fool's Forest",
+    "room_id": 15,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11316,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 16",
+    "region": "Fool's Forest",
+    "room_id": 16,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11317,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 17",
+    "region": "Fool's Forest",
+    "room_id": 17,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11318,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 18",
+    "region": "Fool's Forest",
+    "room_id": 18,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11319,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 19",
+    "region": "Fool's Forest",
+    "room_id": 19,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11320,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 20",
+    "region": "Fool's Forest",
+    "room_id": 20,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11321,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 21",
+    "region": "Fool's Forest",
+    "room_id": 21,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11322,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 22",
+    "region": "Fool's Forest",
+    "room_id": 22,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11323,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 23",
+    "region": "Fool's Forest",
+    "room_id": 23,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11324,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 24",
+    "region": "Fool's Forest",
+    "room_id": 24,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11325,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 25",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 25,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11326,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 26",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 26,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11327,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 27",
+    "region": "Jade Tower",
+    "room_id": 27,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11328,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 28",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 28,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11329,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 29",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 29,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11330,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 30",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 30,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11331,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 31",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 31,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11332,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 32",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 32,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11333,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 33",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 33,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11334,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 34",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 34,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11335,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 35",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 35,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11336,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 36",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 36,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11337,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 37",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 37,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11338,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 38",
+    "region": "Foolish God's Church",
+    "room_id": 38,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11339,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 39",
+    "region": "Foolish God's Church",
+    "room_id": 39,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11340,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 40",
+    "region": "Foolish God's Church",
+    "room_id": 40,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11341,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 41",
+    "region": "Foolish God's Church",
+    "room_id": 41,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11342,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 42",
+    "region": "Foolish God's Church",
+    "room_id": 42,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11343,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 43",
+    "region": "Foolish God's Church",
+    "room_id": 43,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11344,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 44",
+    "region": "Foolish God's Church",
+    "room_id": 44,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11345,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 45",
+    "region": "Foolish God's Church",
+    "room_id": 45,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11346,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 46",
+    "region": "Foolish God's Church",
+    "room_id": 46,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11347,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 47",
+    "region": "Dark King's Lair",
+    "room_id": 47,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11348,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 48",
+    "region": "Dark King's Lair",
+    "room_id": 48,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11349,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 49",
+    "region": "Dark King's Lair",
+    "room_id": 49,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11350,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 50",
+    "region": "Dark King's Lair",
+    "room_id": 50,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11351,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 51",
+    "region": "Dark King's Lair",
+    "room_id": 51,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11352,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 52",
+    "region": "Dark King's Lair",
+    "room_id": 52,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11353,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 53",
+    "region": "Dark King's Lair",
+    "room_id": 53,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11354,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 54",
+    "region": "Dark King's Lair",
+    "room_id": 54,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11355,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 55",
+    "region": "Dark King's Lair",
+    "room_id": 55,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11356,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 56",
+    "region": "Dark King's Lair",
+    "room_id": 56,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11357,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 57",
+    "region": "Dark King's Lair",
+    "room_id": 57,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11358,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 58",
+    "region": "Dark King's Lair",
+    "room_id": 58,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11359,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 59",
+    "region": "Dark King's Lair",
+    "room_id": 59,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11360,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 60",
+    "region": "Jade Tower",
+    "room_id": 60,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11361,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 61",
+    "region": "Jade Tower",
+    "room_id": 61,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11362,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 62",
+    "region": "Jade Tower",
+    "room_id": 62,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11363,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 63",
+    "region": "Jade Tower",
+    "room_id": 63,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11364,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 64",
+    "region": "Jade Tower",
+    "room_id": 64,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11365,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 65",
+    "region": "Jade Tower",
+    "room_id": 65,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11366,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 66",
+    "region": "Jade Tower",
+    "room_id": 66,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11367,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 67",
+    "region": "Jade Tower",
+    "room_id": 67,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11368,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 68",
+    "region": "Jade Tower",
+    "room_id": 68,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11369,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 69",
+    "region": "Jade Tower",
+    "room_id": 69,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11370,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 70",
+    "region": "Jade Tower",
+    "room_id": 70,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11371,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 71",
+    "region": "Jade Tower",
+    "room_id": 71,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11372,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 72",
+    "region": "Septentrion",
+    "room_id": 72,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11373,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 73",
+    "region": "Septentrion",
+    "room_id": 73,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11374,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 74",
+    "region": "Septentrion",
+    "room_id": 74,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11375,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 75",
+    "region": "Septentrion",
+    "room_id": 75,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11376,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 76",
+    "region": "Septentrion",
+    "room_id": 76,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11377,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 77",
+    "region": "Septentrion",
+    "room_id": 77,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11378,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 78",
+    "region": "Septentrion",
+    "room_id": 78,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11379,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 79",
+    "region": "Septentrion",
+    "room_id": 79,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11380,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 80",
+    "region": "Dark King's Lair",
+    "room_id": 80,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11381,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 81",
+    "region": "Dark King's Lair",
+    "room_id": 81,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11382,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 82",
+    "region": "Septentrion",
+    "room_id": 82,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11383,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 83",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 83,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11384,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 84",
+    "region": "Forbidden Thermomewclear Plant",
+    "room_id": 84,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11385,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 85",
+    "region": "Devil's Dump",
+    "room_id": 85,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  },
+  {
+    "location_id": 11386,
+    "gamemode": 1,
+    "location_name": "(Chelsea) Room 86",
+    "region": "Dark King's Lair",
+    "room_id": 86,
+    "category": "room",
+    "item_index": "N/A",
+    "progression_hint": "filler"
+  }
+]

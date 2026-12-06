@@ -1,0 +1,493 @@
+1.5 — Offline release checks
+============================
+Seeds 0–24 on both difficulties, both map objectives and both item settings
+produced 200 distinct validated doorway tables. Every table compiled to 186
+native route rows. Full Completion reached all 86 rooms, all 50 Bunny checks,
+and every intended usable exit. Truly Random reached 2–84 rooms, with the
+ending linked to a Room 0 exit in 36 of 100 maps. Structural checks verified
+orb branch boundaries; 80 Full Completion and 78 Truly Random samples had
+nested sockets. Room 42 held the boots in one of 100 randomized-item samples.
+All vanilla-item samples matched the original reward at every Bunny location.
+24 unit tests passed. Seed 42 Easy passed the local two-campaign map and
+manifest writer in all six combinations. The Windows executable patch call
+was substituted. All vanilla-item override maps matched their source bytes.
+The desktop Tk launcher persisted the selections and chose six distinct save
+profiles. Live Windows gameplay and the first complete 1.5 run remain untested.
+
+1.4.4 — Full Completion map diversity
+=====================================
+Compared seeds 0 through 9 on Easy and Hard in both 1.4.3 and 1.4.4.
+Each difficulty contributes 45 pairwise comparisons over 185 outgoing doors.
+Easy: unique spawn configurations 1 -> 9, mean changed destinations 49.8 ->
+126.3, doors identical across all ten maps 107 -> 15.
+Hard: unique spawn configurations 7 -> 10, mean changed destinations 63.1 ->
+132.4, doors identical across all ten maps 99 -> 15.
+Following each hub doorway past two-door rooms to the next hub, dead end or
+ending, that destination differed in 60.5% of new Easy comparisons and
+58.2% of new Hard comparisons (previously 22.7% and 18.8%).
+All 20 new maps passed the generation checks. All 16 unit tests passed.
+The local two-campaign manifest writer reproduced seed 0 Easy under two
+different Python hash seeds with the installed Windows executable patch mocked.
+Offline comparisons measure generated maps. Live Windows playtesting remains open.
+
+1.4.2 — Connections map navigation
+==================================
+15 offline tests passed. Navigation fixtures cover known reciprocal returns,
+one-way landings, unknown doors, and directional movement in Rooms 52 and 78.
+A Tk run using seed 42 loaded a 1.4.1-format discovery journal, drew zero
+arrows before selection, and drew 19 route arrows from Room 0 to Room 50.
+It also exercised arriving at the destination, selecting with the mouse,
+dragging, and rendering both exit marker states. Live Windows tracking
+and physical orb socket state have not been independently playtested.
+
+1.4.1 — Offline route and integration checks
+============================================
+The generator checks physical socket occupancy and branch escape. On the
+placed map it removes each boss room, each orb reward, and each required
+outgoing exit in turn and searches for any remaining modeled route to the
+ending. All rooms and pickups must be reachable in the intact map.
+Seed 42 on Easy and Hard passed through the local two-campaign item, manifest
+and map writer using a substitute for the installed Windows executable patch.
+The native route table targets Room 82 from Room 48 Exit 4. Live game behavior
+at the switch exit, the shutters and the ending transition needs playtesting.
+
+1.4 — Offline playtest build
+============================
+Run python -m unittest discover -s tests from App. The new tests cover the
+7, 37, 76, 78 and 85 predicates and persistence of discovered doorway bits.
+The normal item manifest and native route builder support the two physical
+76 exits with the same logical destination. Live Windows gameplay, door
+detection, all three corrected landings and Room 71 intro remain unverified.
+No seed is certified for All Rooms Required.
+
+1.3.11 — generator v4, offline verification
+=========================================
+Run "python -m unittest discover -s tests -v" from App. Fixtures cover a
+ten-room onward route with two nested loops, a broken return, a movement item
+inside versus outside a committed branch, a blind drop onto the back of a
+socket, a reversible approach to the same socket, two simultaneous demands
+for a single orb, the Room 23 collision grid, native save switching and
+recovery between saving the previous owner and activating the next owner.
+
+Generated All rooms seeds on Easy and Hard use the real catalog, item rules
+and fixed route table. Seed 42 Easy also passed through all three local
+manifest-generation modes. With two different Python hash seeds its All rooms
+manifest was identical. This integration test replaced the call requiring the
+installed Windows game EXE; room generation and manifest output ran normally.
+For a native playtest, try 42 Easy, then check Room 23 Exit 2 without Wall
+Jump, physical orb placement and retrieval, and local/AP native save resumes.
+
+Earlier release validation records follow.
+
+1.3.10 open drops and return-loop validation
+============================================
+- Restored room26 exit2, room42 exit2 and room52 exit3 as usable outgoing
+  routes. Model their dead-end/bounce arrivals without disabling the exit.
+- A focused drop fixture returns through five onward rooms to the start;
+  removing its loop produces a trapped component. A separate fixture requires
+  an already owned time powerup for escape rather than assuming a future grant.
+- A pickup-order fixture has both orbs initially available: collecting both
+  together appears safe, but collecting Green first exposes a trap. The
+  alternate-order audit detects it. Generated layouts must pass this audit
+  over all reachable ability/count states, in addition to filled-seed spheres.
+- Each layout has 91 reciprocal opposite-facing physical pairs, three distinct
+  real arrival-only destinations, and the ending route: 186 outgoing routes.
+  Physical returns keep their exact partner; arrival-only points are not
+  borrowed physical doors. Missing, reused or mismatched partners are rejected.
+- 372 native door/recall cases exercise both Bunny selectors and every route.
+  40 complete room loads plus native checkpoint recalls compare player/slot
+  state with the native reference, including all three one-way landing points.
+- Real Tk generation verifies original room headers and every tile word stay
+  byte-identical; only shuffled item entity IDs change. New v3 saves start fresh,
+  resume independently, preserve v1/v2 saves and return to the ordinary save.
+- 36 cold AP launches verify marker maps, all modes, isolated saves, native
+  hooks and stale dialogue cleanup. APWorld remains 0.8.3.
+- Native execution is x86 emulation with mocked external file/audio APIs;
+  actual Windows traversal still needs player verification. Generator v3
+  changes topology and item placement, so shuffled maps require a NEW RUN.
+
+1.3.9 reciprocal doorway correction
+====================================
+- Generated layouts have 91 reciprocal opposite-facing pairs, 182 distinct
+  arrivals, no directed fallback/shared targets, and the separate ending route.
+  Malformed pairs are rejected before native table creation.
+- All 14 inside-first arrivals reject first entry even with all items. Opening
+  from the usable side enables the fixed return without another orb. A focused
+  room0->room8->room11 fixture proves the Green Orb gate cannot unlock itself
+  from its blocked side. Gated stubs retain their interior movement limitations.
+- Full original Bunny selectors, shared commit and native arrival math cross
+  every generated doorway and return through the arrival to the exact original
+  room/exit; both player paths and slots. Recall and full checkpoint restoration,
+  facing/momentum, floor collision and both arena shutters remain covered.
+- Closing the four unavailable openings changes only their exact tile words;
+  original headers, other tiles and item entities stay byte-identical. Repeated
+  preparation is stable, and normal local/AP launches do not use these files.
+- Generation/filled-seed verification covers both coverage modes/difficulties.
+  Real Tk checks fresh v2 save isolation, untouched old v1 progress, v2 resume and
+  return to the ordinary local save; native routing stays outside AP launches.
+- Native code runs in x86 emulation; actual Windows traversal still needs player
+  verification. Corrected topology uses generator v2 and requires a new map run.
+
+1.3.8 recall and landing correction
+==================================
+- Reproduce the released1.3.7 router treating a state4 recall snapshot as a new
+  doorway crossing. Require native pending state3 before either router fires.
+- 372 actual doorway crossings plus 372 stale-direction recall commits; native
+  facing/momentum and all unrelated player fields retained. Native solid-tile
+  collision function checks the adjusted side-door foot positions.
+- 28 complete room loads followed by native checkpoint restore (43CEC0), the
+  actual recall state4 branch and complete reload: room and player/slot state
+  match the native reference, including HP/time/equipment and boss intros.
+- Room69 Exit2 lands at X80/Y368. Side arrivals move down at most 32; conditional
+  room3 Exit2B and room43 Exit1 cap at31, room75 Exit1 at15 to avoid solid tiles.
+  Vertical doors and the scripted ending retain their existing heights.
+- Door-pair checks retain documented one-way/exit-only behavior, including
+  room11 Exit4 behind its green-orb gate. No topology or save-version change.
+- Retain one-shot landing/recall and AP launch regressions. Native instructions
+  tested in x86 emulation with mocked file/audio APIs; Windows gameplay still
+  needs confirmation of recall and the revised physical landings.
+
+1.3.7 transition-state correction
+=================================
+- Reproduce from released router: facing bit forced in the wrong direction and
+  both saved velocity fields cleared. Remove those writes for persistent maps.
+- 372 native transitions through both Bunny selectors and the common commit:
+  all 64 player fields retained except the two intended landing coordinates;
+  both facing states, native velocity restoration and multiple save slots.
+- 28 full room loads compared with native transitions to the same landing:
+  identical player/slot state, including HP, time, weapon, inventory, facing,
+  momentum and native boss-intro changes. File and audio APIs mocked.
+- Room32 Exit3 (left arrival) uses X +128. Map/item generation and save-folder
+  version remain compatible with 1.3.6.
+- Retain one-shot Entrance Test's 586 landing cases and 36 full AP cold-launch
+  regression cases. APWorld remains 0.8.3.
+- Native instructions tested in x86 emulation; live Windows confirmation of
+  the facing/momentum correction and room32 spawn is still needed.
+
+1.3.6 verification
+==================
+- Generator: both coverage modes and difficulties; deterministic item/entrance
+  placements; actual item spheres; event dependencies and escape checks.
+- Persistent router: every assigned doorway through both original Bunny
+  selectors, shared native commit and native arrival math; repeated transitions,
+  multiple player slots, offsets, facing, conditional room3 and split room52.
+- Arena: both native shutter parameters; actual Chelsea defeat bit; campaign,
+  room and map-mode guards; open collision after reload.
+- Real Tk: map-mode launch/resume, isolated map save, return to original local
+  save and clean removal of router hooks when disabled.
+- Existing local, AP-launch, reconnect/map, native collection/map-style and
+  one-shot Entrance Test regression checks.
+- No live Windows gameplay available here. First shuffled-map playthrough is
+  still needed for physical traversal/spawn validation against the test notes.
+
+1.3.5 entrance transition correction
+=====================================
+The1.3.4 test called0x44B95D a Chelsea selector. Chelsea's actual live update
+starts at0x44BC10 and its doorway selector is0x44F22B. That third path was not
+hooked, so1.3.4 could retain the original destination. Earlier emulation results
+established behavior only on the two paths exercised, not full live coverage.
+REPRODUCED: actual released1.3.4 code leaves a Chelsea request for room7 armed
+while the live Chelsea selector and native main-loop commit select vanilla room2.
+PASS:586 landing cases cover394 targets through all three original selectors,
+then the shared0x42A24B commit, actual current-room write at0x42A258, and native
+arrival math. One-shot, campaign, scripted transfer, offsets, command replacement
+and publication interruption guards pass. The two early selector sites are native.
+PASS: real Tk navigation/notes/route history, separate test-save/local restoration,
+normal-runtime refresh, headless UI and36 full AP launch preparations retained.
+Windows live gameplay still needs user verification.
+
+1.3.4 entrance research tool
+============================
+PASS: deterministic catalog of 382 physical exit segments plus 12 arrival-only
+      targets across 173 ordinary campaign rooms; stable per-room numbering.
+PASS: all 394 target landings executed through the patched original Bunny or
+      Chelsea selector and original room-arrival math. All four arrival sides,
+      multiple player slots/entities, offsets, cleared incoming momentum, native
+      fallthrough, one-shot consumption, campaign/disarm guards, interrupted and
+      replaced command publication; separate RX code and RW command sections.
+PASS: actual Tk five-tab construction, notes/offset/route navigation persistence,
+      whole-room Open labels, fired-route recording and unclipped default/minimum
+      layout. Separate test save cloned once; test progress stays isolated and
+      returning to ordinary local play restores its save and unpatched selectors.
+PASS: atomic primary/backup annotation saves, backup recovery and failed history
+      write retry; full catalog and annotation export. Test files enter diagnostics.
+PASS: existing local logic/item fills, 36 AP launch preparations, receipt/check/
+      reconnect/hint state, TLS/guardian/UI contracts, all existing native weapon/
+      item/text/map/achievement/leaderboard regressions retained.
+LIMIT: native instructions ran in CPU emulation; Tk tested on a virtual Linux
+      display. Live Windows transitions, hazards, room scripts and traversal
+      requirements still need player validation. No automatic entrance generator
+      or AP entrance-randomizer option is introduced. APWorld remains 0.8.3.
+
+1.3.3 reconnect map recovery
+============================
+PASS: fresh/incomplete local journals with existing server checks, offline check
+      union, cold/running/zero-delta reconnect, live confirmations and relaunch.
+PASS: private map flags initialize independently of physical percentage flags;
+      actual x86 rendering hides checked items with empty physical history while
+      percentage stays physical. Rewards and server releases cannot inflate it.
+PASS: per-seed isolation, physical failed-write retry/persistence, structured hint
+      updates and full AP launch preparation retained. MAP SYNC logs recovery.
+Retain the native map/achievement/leaderboard coverage described below.
+
+1.3.2 external map removal
+==========================
+PASS: four-tab launcher construction and removed map UI/inventory-sampling hooks.
+PASS: independent native hint parser, cached/reconnect hints, Get/SetNotify,
+      Retrieved/SetReply/PrintJSON updates, monitor-only publication, scouts and
+      team/slot filtering, boss/weapon exclusion from item icons, profile isolation.
+PASS: official server hint serialization/routing replay, launch preparation,
+      physical collection persistence and Help/diagnostics regressions retained.
+Native assembly/configuration remain unchanged from the tested 1.3.1 build.
+Player confirmed native dim map appearance and persisted white/red hints on
+Windows in 1.3.1. The external map and its legacy UI tests are retired.
+
+1.3.1 dim full map / native hint colors
+======================================
+PASS: 72 actual x86 map-style cases across campaigns, player slots, hint banks
+      and native fade levels: missing icons white, hinted icons red, 40% unknown
+      room cells, native explored brightness and next-frame exploration updates.
+PASS: physical collections remove hinted icons; AP campaign/local isolation,
+      original exploration/inventory/save buffers unchanged by drawing.
+PASS: room masks derive from bundled vanilla headers; original archive room
+      rectangles independently validate the resulting native draw records.
+PASS: server hint packets update private flags through the monitor, not direct
+      UI-thread memory access. Initial EXE flags and saved hints survive launch;
+      official server hint routing/serialization replays pass all three channels.
+PASS: cached-coordinate migration from actual 1.3.0 code matches clean 1.3.1
+      configuration for AP and shuffled local maps; repeated configuration stable.
+Retained collection/achievement/leaderboard and launch regression results below.
+Native Windows visual rendering and a live hint-to-red-marker test remain to be
+performed by the player. No APWorld update or seed regeneration required.
+
+1.3.0 native collection map / leaderboard test build
+===================================================
+PASS: 336 actual x86 map cases: AP campaign selection/native fallbacks, independent
+      collection/received inventory, multiple player slots and local permutations.
+PASS: 480 menu/result/save cases: physical AP percentage, native local percentage,
+      all four saves, original achievement-count inputs/save words unchanged.
+PASS: both AP low-percent achievement paths skip their unlock blocks; both local
+      branches retain native low-percent decisions. Regular/all-items leaderboard
+      entry points return without Steam calls across all AP weapon modes/local.
+PASS: initialized private flags are present before monitoring; RX code/data and
+      RW state are separate, configuration/permutations remain idempotent.
+PASS: physical journal save/reload/profile isolation, receives/releases excluded,
+      durable failed-write retry, imported legacy baseline and real paused monitor
+      drains native events without menu grants. Existing AP check format retained.
+PASS: retained native item/weapon/torch/text/DeathLink behavior, 36 launch paths,
+      1,000 local logic fills, reward rollback/replay, state recovery/migration,
+      TLS policies, bounded UI work and existing Help/UI behavior.
+Windows native rendering/gameplay, ending screens and live leaderboard behavior
+remain to be tested by the player. No APWorld update or regeneration required;
+old collection baselines can include earlier released checks. Popup coloring is
+still pending. Historical validation below describes earlier builds.
+
+1.2.7 / APWorld 0.8.3 help update
+================================
+This update adds setup documentation, option help, client Help/About and clearer
+errors. Requirements, item/location IDs, reward plans and slot-data remain
+unchanged from 0.8.2.
+
+PASS: APWorld 0.8.3 registers its setup tutorial and includes its exact guide.
+PASS: all world generation methods, requirements, item/location data and reward
+      journal byte/AST-equal to 0.8.2; the same 0.8.0 slot format is retained.
+PASS: 144 actual AP 0.6.7 world contracts accepted by client 1.2.7, plus 36 fresh
+      restrictive fills across campaigns/difficulties/weapons/boss settings.
+PASS: focused escape/aggregate/goal rules, 4096 nested-route combinations and
+      3000 deterministic receipt/retry checks on the current packaged world.
+PASS: 576 YAML roundtrips and 36 developer fixture configurations.
+PASS: actual AP 0.6.7 Main pipeline generated a fresh 0.8.3 multidata seed.
+PASS: verified TLS server using that seed: authentication, names/scouts, console,
+      130 checks/receipts, 30 Random Weapons, Sync, automatic/manual reconnect,
+      DeathLink and victory.
+PASS: real Tk Help menu callbacks and all four tabs; cheat toggles preserve
+      dimensions and warning visibility at 1030x800 and 930x700, with a completed
+      Both session. The session card no longer contains the old check counter.
+PASS: failed connection to unreadable primary AND backup keeps both records;
+      diagnostics export includes those exact files without an active session.
+PASS: About/help/log folder callbacks, version reporting, migration conflicts,
+      backup recovery, instance lock, failure retries, three-tick reload restores,
+      escaped notifications, bounded UI work, TLS policy and guardian behavior.
+The previous 1.2.6 Windows EXE/private runtime is reused without changes; its
+bootstrap launches the current versioned Python application.
+
+Windows executable startup and native play are still pending on a real Windows
+PC. The existing Wine Unix-socket restriction has not changed.
+
+Retained earlier validation:
+
+1.2.6 audit and package validation
+=================================
+Pre-change audit found two additional issues: saved native receipt records were
+not fully compared with their reward plans, and an exited guardian only warned
+without closing the unprotected game. Both are addressed.
+
+Post-change checks cover portable layout and locked migration; exact preservation
+of native saves, session identities, journals and active save ownership; refusal
+to merge competing data; archive of legacy launch files; malformed/duplicate
+receipt backup recovery; guardian-exit escalation; removed-log widget drain;
+only four UI tabs; stable cheat-toggle dimensions and visible warning controls.
+
+The release is a Windows GUI PE bootstrap with only standard Windows DLL imports,
+plus a bundled official CPython 3.13.16 embeddable runtime and matching Tcl/Tk MSI
+components. Official embedded ZIP SHA256:
+97dae5274cc54867065e8d5a3226e48c35017ed332a0fdb0e27d5b5821961297
+Networking wheels: websockets 13.1 cp313 win_amd64, certifi 2026.7.22.
+Runtime/third-party licenses are included. Application test/checklist/dependency
+installer files are not part of the user package; build sources live privately
+under App/Build. APWorld 0.8.2 and all 174 baseline maps are unchanged.
+
+Windows runtime execution under Wine is BLOCKED by this environment's restriction
+on Unix sockets. Do not interpret packaging/import dependency checks or Linux
+real-Tk layout tests as a native Windows execution pass. Native Windows startup,
+rendering, long play, process alerts and a second player's client remain pending.
+
+Current/retained test coverage follows. AP packet simulator coverage is now a
+developer fixture, not a product feature or launcher tab.
+
+Client 1.2.6 validation — 2026-10-03
+===================================
+
+PASS: 1,000 local campaign fills (250 seeds x 2 campaigns x 2 difficulties).
+      Each has 50 unique items, all locations reachable from an empty logical
+      inventory and final boss requirements satisfied; deterministic repeats.
+PASS: encrypted map output matches all 100 placements on sampled Easy/Hard runs.
+PASS: 36 option combinations match actual APWorld 0.8.0 fill_slot_data exactly.
+PASS: 576 YAML configurations round-trip with correct options and registered
+      item names; all 576 combinations accepted by official AP 0.6.7 settings parser.
+PASS: 36 cold Connected packets and complete launch preparation paths: item and
+      weapon records, 50/100 markers, both characters unlocked, native sections,
+      save isolation and stale dialogue override removal. Weapon room metadata "Various" supported.
+PASS: all 36 offline AP configurations: correct reward pools; actual client
+      receive/journal/check handling; persisted restart and Sync deduplication.
+      Adjacent item/weapon events have independent correct checks. Unverified
+      connection checks persist without sending; unverified receipts ignored.
+PASS: official Archipelago 0.6.7 password-protected loopback server with both
+      an existing 0.8.1 seed and a newly generated 0.8.2 seed: 130
+      checks/receipts, 30 Random Weapons, Sync without duplicate grants,
+      manual/automatic reconnect, DeathLink bounce and victory status.
+      Real TLS server with a verified temporary CA: bare-host WS-to-WSS retry,
+      explicit WSS reconnect, item/location DataPackage, all 130 LocationScouts
+      without creating hints, and a player console command.
+PASS: mocked memory runs actual grant/reconcile code: safe menu gates;
+      HP/Time/Mana increments; one-time consumable ownership; consumed Doll not
+      refilled; rollback restore; receipt indexes; weapon rolls without immediate repeats;
+      Nothing; campaign queues; seed/slot and native save isolation; named weapon
+      pickup unlocks without equip; death/rescue/echo gates; goals without bosses.
+PASS: x86 emulation of supported EXE and patched native sections:
+      all five weapon types across all 32 unlock masks; locked pickups check
+      without equip, unlocked and repeat pickups use native equip, Randomized
+      suppresses native grants. Unlocking after a locked touch works.
+      Separate item collision events, 129 events including ring wrap, actual
+      entity coordinates and ordinary non-marker continuation paths.
+      744 spawn/drop guard cases: three weapon modes, both campaigns, 31 native
+      flags, owned/unowned states and two guards. Only Bunny weapon flags bypass;
+      other ownership flags/native condition flags retained. Effect-render
+      subcall is mocked, not rendered in this test.
+PASS: 480 actual torch-gate combinations: same-equipped-weapon drops bypass
+      only in Bunny's two check modes; Normal and Chelsea preserve native rules.
+      AP collisions never open anonymous/repeated native check messages.
+PASS: native private-ID UTF-16 reader copies named notifications into the actual
+      caller's destination; all 200 native text IDs retain their reader, including
+      achievements. IDs 200+ retain their alternate native renderer. Fixed check
+      bottom and receipt top positions in both native display modes.
+PASS: 50,000 worker UI updates coalesce and bound pending history; UI session
+      polling defers without blocking/reordering when the monitor holds its lock.
+      Foreign-game item ID collision, player/PrintJSON names, named bottom/top
+      receipt flow, replay with sender persistence, repeat locked weapon checks,
+      Unicode bounds/native-command escaping and untrusted TLS rejection.
+PASS: guardian's actual loop with mocked Windows process handles: closes only
+      the held game handle on launcher exit or heartbeat timeout; logs and alerts;
+      both handles close. Pure health checks cover monitor stalls and resume grace.
+PASS: actual monitor keeps availability at 2 for local/AP despite menu/save resets.
+PASS: single-campaign native marker guards preserve vanilla Dolls/Elixirs and
+      send no AP pickup event in the other campaign; active AP markers retained.
+PASS: Python compilation and headless UI construction/callbacks/config/export;
+      all right-hand explanations refresh through variable traces, including
+      campaign weapon normalization, concise spoiler-free help, one colored
+      status banner and cheat pool gating.
+PASS: logged flagged DeChronus death/rescue/defeat states are normalized using
+      the native 0x3FFFFF mask; scripted deaths/revivals and pending deaths are
+      suppressed, genuine combat deaths send and the final check stays once.
+PASS: 10,000 sequential normal/admin rolls each: all intended modes appear,
+      reasonable distribution, no immediate repeats and deterministic replay. Existing
+      journal plans are unchanged. Admin IDs that overlap Dolls never grant
+      consumables/ownership bits. Enabled campaign check totals are accurate.
+
+PASS: failure-injected native check writes roll back RAM state and retain the
+      event cursor, then send exactly once on retry. Persisted boss defeat/check
+      gap recovers once. Server-confirmed checks persist separately.
+PASS: corrupted/malformed primary recovers exact committed admin plans from a
+      validated backup; wrong identity is refused. Old offline slot policy and
+      manual Doll records resume. Cross-process lock rejects concurrent launches.
+PASS: 1,000 queued plans per pool exclude the preceding plan, allow A-B-A and
+      preserve replay after pool changes. Actual reconcile restores equipment for
+      three healthy reload ticks only. Exact official unnumbered/foreign/self/
+      Nothing message text is checked through the native notification buffer.
+PASS: actual monitor with failing processing stops its held test process and
+      queues an alert without refreshing heartbeat; health threshold and fatal
+      event overflow are tested. No real OS process is terminated in this test.
+
+Current world verification:
+PASS: packaged APWorld 0.8.2 loads with official manifest in AP 0.6.7; the full
+      Main generation pipeline emits multidata and spoiler. All option contracts
+      and generation fills are checked on official AP 0.6.7.
+      1,090 restrictive world fills plus 10 non-local three-player fills passed
+      against the unchanged world rules on the official 0.6.7 engine.
+PASS: archive integrity and all 174 baseline map templates unchanged.
+
+These counts describe logical fills and automated protocol/memory/emulator
+checks, not Windows playthroughs. Native game execution, torch timing, textboxes,
+save/load transitions, real GUI rendering and DeathLink/Elixir behavior still
+need the Windows manual checklist in TEST_CHECKLIST.txt. The windowless Windows
+startup and actual OS termination/alert behavior are not executed on Linux.
+
+Developer tests (from the client folder):
+  python tests/test_client.py
+  python tests/test_ui.py
+  python tests/test_availability.py
+  python tests/test_yaml_offline.py  (PyYAML for export verification)
+  python tests/test_launch.py       (original_assets EXE in parent workspace)
+  python tests/test_native.py       (Unicorn and BMD_TEST_EXE)
+  python tests/test_update_124.py
+  python tests/test_update_125.py
+  python tests/test_update_126.py
+  python tests/test_reliability.py  (websockets and certifi)
+  python tests/test_server.py       (BMD_AP_ROOT=official AP 0.6.7 source;
+                                    BMD_TEST_MULTIDATA=generated seed ZIP;
+                                    BMD_TEST_TLS=1 for TLS, requires openssl)
+
+Runtime requirements.txt contains websockets and certifi for real AP connections.
+PyYAML, Unicorn and AP source are verification dependencies, not required to play.
+1.2.8 Location Map prototype
+===========================
+PASS: extraction from the real supported game archive, 86 Bunny/87 Chelsea room
+      layouts and the exact decoded bmd02 texture; source archive hash unchanged.
+PASS: actual pickup coordinates map inside their rooms for all 100 item checks;
+      all 25 enabled boss locations have corresponding campaign room geometry.
+PASS: 36 map slot configurations, progressive mana/access requirements, acquired
+      versus pending receipts, reward-free marker model and profile isolation.
+PASS: Connected Get/SetNotify subscription, Retrieved and SetReply updates,
+      PrintJSON Hint fallback, wrong-slot/team/key rejection and scouts excluded.
+PASS: real Tk background extraction, both maps/all 130 markers, green/red dots,
+      yellow hint rings, boss diamonds, weapon strip, collected removal/counts,
+      campaign filtering and stable Bunny/Chelsea ordering after profile switches.
+PASS: real Tk existing Help/cheat layout at default and minimum window sizes;
+      all five tabs, UI construction, help/diagnostics and version reporting.
+PASS: 36 cold Connections/full launch preparations, weapon roll/receipt replay,
+      DeathLink scripted/fight distinctions, write retries, reload restoration,
+      state backup/migration/locks, bounded UI work and TLS verification policies.
+No APWorld or native-hook changes; retain APWorld 0.8.3. Reuse the existing GUI
+bootstrap/private Windows runtime. Windows gameplay and live-server hint/map
+updates in this new build still need the player's test; the real Tk test used
+Linux and the original game assets. No popup-color change in this prototype.
+1.2.9 Location Map marker polish
+===============================
+PASS: single checks at room centers, multiple checks evenly spaced as centered
+      groups in horizontal/vertical/square rooms, deterministic ordering and
+      recentering after collection, including mixed item/boss groups.
+PASS: all actual item/boss room groups stay within the original game geometry.
+PASS: real Tk all 130 equal-size marker footprints, pixel-aligned coordinates,
+      no glow objects, hint-only yellow rings, collection/counts, campaign hiding
+      and profile switching at default/minimum sizes.
+APWorld, access rules and gameplay code are unchanged; popup coloring is pending.

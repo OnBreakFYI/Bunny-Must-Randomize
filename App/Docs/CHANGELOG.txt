@@ -1,0 +1,501 @@
+1.0 public release
+- Renamed the launcher, removed the example YAML, and made Normal weapons the default for new Archipelago settings.
+
+1.8.27
+- Chelsea's Map Tracker recognizes arrivals at Room 3 E2 and Room 26 E2 before Grenade.
+
+1.8.26
+- Chelsea Easy Full Completion with randomized items now builds layouts from native room connections, validating batches of door swaps and drop recovery. The right route can continue while the upper route needs equipment. This setting no longer uses the two fixed-item fallback maps.
+- Place the Room 43 hallway on a required approach while preserving its Room 14 entrance. When few reachable pickups remain, prefer an item that opens another pickup or event.
+
+1.8.25
+- Bunny Room 23 bottom entrance now uses the standard vertical landing.
+
+1.8.24
+- Both local campaigns build Full Completion around a playable item and event route, then insert ordinary arena hallways on approaches the player needs. A native save room on the approach increases its placement weight. Consecutive fights are possible.
+- Easy checks that no other non-ending encounter is reachable before El Bobonboi. Other interchangeable arenas use the seeded four-position shuffle. Hard has no boss-order pacing. The native finale and special arena entrances retain their traversal rules.
+- Bunny Room 5 left entrance retains its horizontal inset and now lands on the floor.
+
+1.8.23
+- Chelsea Easy Truly Random verifies usable Grenade and six combined points before recommending DeChronus. Two points come from starting health.
+
+1.8.22
+- Chelsea Truly Random now prepares usable Grenade on Hard. Easy also needs four combined health, mana and Elixir points, including two starting health. The native ending stays accessible.
+
+1.8.21
+- Disabled Steam achievement grants and achievement-progress writes for Local Randomizer, Boss Rush, Archipelago and Entrance Test. Verified alongside leaderboard protection at launch.
+
+1.8.20
+- Chelsea Easy Truly Random validates a route to DeChronus with usable Grenade and six combined health, mana upgrades, and Elixirs. Starting health contributes two. Updated What's Next for these generated maps.
+
+1.8.19
+- Easy Truly Random now uses a four-position boss shuffle for both campaigns. Protected and non-hallway arenas retain their slots.
+
+1.8.18
+- Bunny Easy Truly Random places earlier bosses in earlier reachable arena slots, then revalidates the map. The ending stays in its shuffled slot.
+
+1.8.17
+- Chelsea Room 3: crossing the wall from the bottom entrances requires usable Ladder or Wrath of Gods. Applies to upper exits and the upper pickup.
+
+1.8.16
+- Both campaigns now allow up to 50,000 attempts for every local map objective and standalone randomized-item fill, on Easy and Hard. Generation stops at the first valid result.
+
+1.8.15
+- Local launch prepares seed files in the background and logs stage times. Entrance Test loads on demand. Reused bundled room data and Chelsea orb requirements. Raised Chelsea Truly Random to 50,000 map attempts.
+
+1.8.14
+- Boss Rush: restored the sealed Chelsea finale, enabled queued runs on file selection, and shortened the hitless notice.
+
+1.8.13
+- Boss Rush: Bunny enters Rooms 29 and 30 from the left. Added permanent per-run weapon unlocks, hitless bonus shop picks, Easy progress recovery, and full Elixir recharge on pickup. Suppressed the Room 43 scripted save point for both characters.
+
+1.8.12
+- Boss Rush: Chelsea attack picks grant +3, +2 and +2 levels. Chelsea enters Rooms 29 and 30 from the right. Bunny no longer rolls Roppongi Missiles.
+
+1.8.11
+- Chelsea Boss Rush: moved all four hub pickups four tiles right and one down, removed both floor switches, and added Ladder at the start of Easy. Ordinary rewards now use IDs 0, 1, 4 and 6.
+
+1.8.10
+- Fixed Queue New Game closing Boss Rush while staging the next seed.
+
+1.8.9
+Aligned launcher forms and status messages. Boss Rush has a Randomize seed
+button. Launch Local Randomizer appears above Map Tracker.
+
+1.8.8
+Restore the shared randomizer save and display configuration across all launcher
+modes. Vanilla retains its own native save filename.
+
+1.8.7
+Give Local, Archipelago, Boss Rush and Entrance Test unique native disk and
+Steam Remote Storage filenames. Preserve previous saves.
+
+1.8.6
+Boss Rush has Start / Resume and Queue New Game. Queued runs start at the
+next doorway. Bunny gets a seeded alternate when the offered weapon is equipped.
+
+1.8.5
+Local, Archipelago and Boss Rush each share four native slots within that mode.
+Local Recent Seeds restores settings and displays Bunny and Chelsea pickup counts.
+
+1.8.4
+Boss Rush uses native shutters during encounters. An early exit returns to the
+current boss; either exit returns to rewards after confirmed defeat.
+
+1.8.3
+Ground unadjusted side arrivals against the destination floor in both campaigns.
+Use tested doorway offsets exactly, including horizontal-only adjustments.
+
+1.8.2
+Local options default to Vanilla on new installs. Renamed Map Tracker and hid
+the two developer tabs until the user types debug. Entrance Test uses production
+landing offsets. Corrected Chelsea side arrivals, Room 30 E2 and spike equipment
+checks. Bunny Room 29 pickup access follows the arrival side. Hard Full Completion
+can separate arena groups with corridors and exchange the two switch rooms.
+
+1.8.1
+Boss Rush displays each available reward's native icon before collection.
+Bunny's weapon offer stays fixed for the round. Her last arena leads to Room 82.
+Shortened the starting notice. All game launches verify both leaderboard blocks.
+
+1.8.0
+Added local Boss Rush for both campaigns with isolated maps and native saves,
+seeded rewards, optional shuffled boss order, and hub returns on retreat.
+The launcher accepts a pending seed while the game is open.
+
+1.7.8
+Chelsea validates physical doorway choices throughout the completion route.
+An arrival must be able to return, reach the next objective, finish the run
+or gain a local unlock that leads to one of those outcomes. Room 26 save
+safety and the Room 57 lights are evaluated against the arrival inventory.
+Rooms 18, 52, and 76 use total health where the notes call for it. Elixirs are
+rechargeable. Required routes use the Pinwheel plus Wrath approach to Room
+32 E1 until the Ladder-only approach from the lower area is verified.
+Regenerated maps use a separate save directory.
+
+1.7.7
+Chelsea randomized maps check whether Room 57 can be entered before Grenade
+or Wrath can be cast, including when a player skips either spell or mana.
+Easy can start with Ladder or Grenade and provides reachable mana for either.
+Easy routes plan for one permanent health upgrade before the Room 29 fight.
+Easy Full Completion also favors placing that boss later in the boss order.
+Regenerated maps use a separate save directory.
+
+1.7.6
+Bunny and Chelsea randomized maps and Entrance Test mark the six zone introductions as seen on room load.
+
+1.5 — Independent items and map objectives
+- Choose Vanilla or Randomized Items with original, Full Completion or Truly
+  Random Bunny maps. Shuffled seeds use generator v8 and isolated saves.
+- Generate retraceable orb branches, including nested gates and reward rooms.
+- Validate every usable exit in Full Completion. Truly Random allows partial
+  maps and an early ending. The generator has no general orb-use quota.
+- Correct Room 77 directionality and separate Room 42 from vanilla green access.
+- Randomized pickups draw the boots from the legal shuffled pool each seed.
+
+1.4.6 — Align door markers by map screen, increase room gaps by 50%, and
+show only crossing arrows. Room 79 Exit 1 uses exact landing offset (-80,+48).
+
+1.4.5 — Multi-room route guidance
+- Follow numbered exits and continuous map directions through intermediate rooms.
+- Show a conditional path over discovered connections when live movement and
+  switch checks cannot confirm a route. Permanent one-way geometry still applies.
+- Recognize the starting socket after an observed return through an orb door.
+- Removed the Find current room button. Generator v7 and discovery journals
+  remain compatible with 1.4.4.
+
+1.4.4 — Full Completion map variety
+- Seeded hub rewiring, corridor insertion, drop relocation and branch reward
+  swaps. Each successful batch becomes the starting point for the next.
+- Shuffle orb dependencies and vary the number of bosses on the opening route.
+- Check Room 9 approaches before assuming Bunny can decline an arena entry.
+- Easy additionally tests whether Chelsea can be reached while skipping each
+  other boss. Map generation and save namespaces move from v6 to v7.
+
+1.4.3 — Mark both ends of a crossing as visited, including one-way landings.
+Existing seed journals automatically supply past arrivals.
+
+1.4.2 — Connections map navigation
+Used and unused doors have distinct markers. Selecting a room draws a single
+live itinerary through discovered links and lists the exact exits to take.
+Seed generation, saves, and the door discovery journal carry forward from 1.4.1.
+
+1.4.1 — Full Completion
+- Generated Bunny maps use Full Completion. The normal route goes through the
+  eleven boss arenas, all four orb colors, the Room 5 portal via Room 78 Exit 2,
+  and the Room 48 switches. Room 48 Exit 4 connects to the ending.
+- Chelsea has ordinary randomized connections on both sides. Easy keeps her
+  last and delays Room 9. Hard shuffles the arenas subject to progression.
+- Boss-route checks run during generation. The game can accept a sequence break.
+- Full Completion uses new seed-specific saves and keeps the Connections tab.
+
+1.4 — Connections map and updated Bunny logic
+- Discovery-only Connections tab for shuffled Bunny runs. Per-seed journal,
+  native doorway discovery bits, direction arrows and spaced vanilla geometry.
+- Short Adventure requires full reachability and permits an early finale.
+- Revised Easy and Hard pickup rules, switch and portal chains, stable landing
+  coordinates, Room 76 aliases, same-room rejection and Easy starting Gears.
+- Experimental All Rooms Required certification remains under development.
+
+1.3.11 — Hub loops, four-orb finale and per-seed saves
+- Bunny All rooms uses map generator v4. All 86 rooms and 50 pickup checks
+  are accessible. The ending requires all four orb colors through native doors.
+- Validate reversible socket excursions, safe landings, alternate pickup orders
+  and branch-local return routes. Preserve natural one-ways and nested loops.
+- Isolate map-Off native saves by seed and difficulty. Native save switching
+  uses an atomic owner record with recovery after an interrupted switch.
+- Room 23 Exit 2 lands at (272,1918), pending native playtesting.
+
+1.3.10 — Keep one-way drops open and require return loops
+- Remove the added walls at room26 exit2, room42 exit2 and room52 exit3.
+  No room tiles or original exit openings are changed by map generation.
+- Model those arrivals as unusable approaches to the upper room, while keeping
+  the outgoing drops and their fixed doorway partners available.
+- Include the game's three existing nonterminal arrival-only points, with one
+  unique source each. They never replace another physical door's return partner.
+- Prove an onward return to the starting region at every item progression
+  sphere and alternate pickup order, using the items available then. Multi-room
+  loops are allowed; future items cannot be assumed to provide an escape.
+- Repair one-way trap components as well as disconnected room components.
+- Map generator v3 uses separate new-run saves; v1/v2 saves remain preserved.
+  Local maps Off, Chelsea's map and Archipelago remain unchanged.
+
+1.3.9 — Correct reciprocal doorway pairing
+
+- Correct the interpretation of blocked-arrival notes: orb gates must first be
+  approached from inside their room, then keep the same partner for backtracking.
+- Pair every usable doorway reciprocally with exactly one opposite-facing exit.
+  Remove both directed fallback paths that reused somebody else's arrival.
+- Track inside-first gate opening in traversal logic; do not bootstrap access
+  from behind the closed gate or require another orb for the opened return.
+- Close the three explicitly nonreturnable drops (26/2,42/2,52/3) and unreachable
+  6/1 only in shuffled-map launches. Every other tile/item remains intact.
+- Reject missing/mismatched pairs before publishing a native route table.
+- Use generator v2 and separate v2 map save/spoiler folders. These corrected maps
+  require a new run; old v1 saves, ordinary local saves and AP sessions remain.
+- Retain recall, native player-state preservation and reviewed spawn offsets.
+
+1.3.8 — Recall and entrance landing correction
+
+- Only route actual native doorway transitions (state3). Recall/revival reloads
+  (state4) retain their saved doorway direction without shuffling a second time.
+  Apply the same guard to armed one-shot entrance tests.
+- Add X +48 to room69 Exit2. Lower side-door arrivals by up to 32, stopping
+  before a solid floor; retain vertical doors and the scripted ending position.
+- Keep room11 Exit4 exit-only according to its green-orb-gate annotation.
+- Preserve existing map/item layouts, save paths, facing and momentum behavior.
+- Exercise native checkpoint restore plus full room reload, stale direction
+  guards, native floor collision and paired/explicit one-way connections.
+
+1.3.7 — Preserve player state through shuffled doors
+
+- Remove the persistent router's reversed facing override and velocity reset.
+  Native facing and momentum now carry through shuffled transitions; all other
+  player fields remain under the game's normal room-transition behavior.
+- Add X +128 at room32 Exit3 (left entrance).
+- Preserve 1.3.6 map connections, item placements and isolated save paths.
+- Extend native regression coverage to all player fields and complete room loads,
+  comparing shuffled transitions against native transitions to the same landing.
+
+1.3.6 — Local Bunny entrance randomizer
+
+- Add Off / Minimal completion / All rooms on the Randomizer page.
+- Generate stable opposite-facing door pairs before item fill; retain explicit
+  one-way/exit-only behavior, unsafe-arrival exclusions and reviewed offsets.
+- Evaluate directed doorway traversal, backtracking, cumulative time items,
+  persistent room unlocks, four-switch gates, room52->room5 events and goal.
+- Minimal coverage places only progression required by its goal route in logic;
+  All rooms verifies every room and every Bunny pickup after item placement.
+- Native route table works without client polling and survives game save loads.
+- Open both room79 arena shutters after Bunny defeats Chelsea, only in map mode.
+- Separate local map saves by generator/seed/coverage/difficulty.
+- Recognize the conditional room3 Exit2B while preserving old test-note keys.
+- Keep APWorld0.8.3, AP hooks, normal local seeds and Chelsea topology unchanged.
+
+1.3.5 / APWorld 0.8.3 - Entrance routing correction
+* Move one-shot routing to the common room-transition commit immediately before
+  the game accepts its next room ID. It covers all three tile-exit handlers,
+  including Chelsea's actual live movement path missed by1.3.4.
+* Restore the two early selector hooks. Guard scripted transfers separately,
+  add detected-transition counts, and record arm requests in the debug log.
+* Extend native tests beyond selector outputs: run all three selectors through
+  the real shared commit and verify the actual current-room ID before arrival.
+* Entrance keys, notes, offsets and isolated test saves remain compatible.
+
+1.3.4 / APWorld 0.8.3 - Entrance research tool
+* Add Entrance Test with 382 stable numbered physical exits and 12 arrival-only
+  targets, Bunny/Chelsea selection, per-room doorway diagram and live position.
+* Native one-shot routing at actual door collision; explicit arrival coordinate
+  translation, X/Y offsets, cleared incoming velocity, campaign/token guards.
+* Keep test routing outside reversal history; normal launches refresh the EXE
+  without entrance hooks. Room geometry and ordinary/AP generation are unchanged.
+* Separate cloned test save; automatic annotation/offset persistence, whole-room
+  Open labels, per-entrance route notes, route history and full JSON export.
+* This is an entrance tester; seed topology generation and AP entrance options
+  are not implemented yet. Landing hazards and traversal remain player-tested.
+
+1.3.3 / APWorld 0.8.3 — Reconcile collected map locations
+=======================================================
+- Fix missing-map icons reappearing when the separate physical-pickup journal
+  is incomplete: reconcile durable local checks with Archipelago's confirmed
+  checked locations on every connection and later RoomUpdate packets.
+- Publish completed map locations before launching and when the monitor attaches;
+  refresh running/paused maps after reconnect, including zero-delta reconnects.
+- Keep offline checks/touches, scope progress to seed/team/slot, and log the map
+  restoration total. No manual state edits or seed regeneration needed.
+- Separate map-completion words from physical-percentage words. Received rewards
+  never clear location icons; server releases do not inflate physical percentage.
+- Retain dim rooms, white/red hints, local mode, native save/achievement policy
+  and all boss/weapon checks. APWorld unchanged.
+
+1.3.2 / APWorld 0.8.3 — Native map only
+======================================
+- Remove the external Location Map tab, its artwork-loading UI, animation timer,
+  reachability display and inventory sampling. Keep four tabs: Randomizer,
+  Create YAML, Archipelago, Debug / Grants.
+- Retain independent AP hint parsing, cached/reconnect hints and native white/red
+  item markers. Native map code and room dimming are unchanged from 1.3.1.
+- Boss/weapon checks remain functional without map markers; their server hints
+  remain readable in AP Console. APWorld, seeds and player data unchanged.
+
+1.3.1 / APWorld 0.8.3 — Dim full map and native hints
+===================================================
+- Reveal the full native room layout by default. Unexplored room cells render
+  at 40% RGB brightness; explored cells keep their native tint and fade. Real
+  exploration, room-entry triggers, saves and inventory remain unchanged.
+- Missing items render white; hinted AP item locations render red. Item icons
+  retain normal brightness and disappear on collection. Unselected AP campaigns
+  retain native behavior; local maps do not inherit AP hints.
+- Initialize hint flags before launch and refresh them through the monitor when
+  server hints change, including while paused on the native map. Reuse existing
+  server hint subscriptions and persisted hints; no automatic hint purchases.
+- Retain the external map for boss/weapon checks and reachability. APWorld and
+  existing seeds unchanged; 1.3.0 collection/achievement/leaderboard rules retained.
+- Popup text coloring remains pending. Native Windows appearance needs testing.
+
+1.3.0 / APWorld 0.8.3 — Native collection map test
+================================================
+- Native map marks uncollected item locations. AP reads private physical-pickup
+  flags; local mode remaps coordinates to the seed permutation and reads normal
+  ownership. Inventory, abilities and pickup suppression flags stay separate.
+- AP save-menu/ending percentages use physical collection out of 50 per campaign;
+  other achievement inputs remain native. Boss/weapon checks are excluded.
+- Block both low-percent achievement branches only for AP launches. Local
+  low-percent achievement rules remain enabled. Existing achievements stay earned.
+- Disable both Steam leaderboard score-upload entry points in AP AND local
+  launches; keep the local timer, results display and original game untouched.
+- Persist physical touches separately from receives/server releases; retry failed
+  writes without advancing the native event cursor. Import old saved item checks
+  once, with the release-history limitation explained in the console/README.
+- Initialize native display data before process startup. Drain already-published
+  native pickup events in pause/map/results screens without granting from menus.
+- Keep the external Location Map tab as backup. APWorld/requirements unchanged.
+  In-game popup white/orange text coloring remains pending.
+
+1.2.7 / APWorld 0.8.3 — Help and setup polish
+===========================================
+- APWorld registers and bundles its current spoiler-free setup tutorial.
+- Concise world option descriptions match the YAML creator; all defaults, IDs,
+  requirements, pools and slot data remain unchanged. Existing seeds still work.
+- Help menu: README, AP setup guide, log folder, diagnostics export, About.
+- About/diagnostics identify bundled world and tested Archipelago versions.
+- Actionable startup, missing-assets, instance-lock, migration and incompatible-
+  seed errors; backup recovery explains next steps in the console.
+- Removed the leftover recorded/confirmed check counter from the session card.
+- Diagnostics can include the refused session state/backup even before a session
+  connects successfully. Data and native save handling are unchanged.
+
+BMD Randomizer 1.2.6 — 2026-10-03 UTC
+====================================
+
+* Standalone 64-bit Windows launcher with private Python 3.13.16, Tcl/Tk,
+  websockets 13.1 and certifi 2026.7.22. No external Python/dependency install.
+* Clean root: BMD_Randomizer.exe, README, App and APWorld. Saves/settings/logs
+  live under Data. Legacy flat data migrates with the installation lock held;
+  old code/batch files are archived, and competing progress copies refuse merge.
+* Four tabs: Randomizer, Create YAML, Archipelago, Debug / Grants. Remove AP Test
+  UI, controls and launch/reset implementation; simulator retained only as a
+  developer test fixture. Remove log tabs but keep rotating disk logs/diagnostics.
+* Fix cheat toggle resizing with a fixed control column. Compact connection,
+  session and DeathLink controls so warnings fit without expanding the window.
+* Pre-change audit: a guardian exit only warned; now it closes the unprotected
+  game through the same tracking-failure path. Validate native receipt records
+  against saved reward plans, source uniqueness and commit history before loading.
+* Post-change audit: prevent missing log-widget attribute fallback; keep writes
+  to disk without queuing removed widgets. Keep guardian script path in App while
+  heartbeat/progress live in Data. Preserve active save ownership through migration.
+* APWorld remains 0.8.2; rules, IDs, locations and existing seeds unchanged.
+
+!release already works through room chat when the host allows it. No custom
+release feature, console scrollbar or command history added.
+
+Build/protocol/recovery and Linux real-Tk tests pass. Native Windows execution
+is blocked here by the environment's Unix-socket restriction; live Windows
+launching/gameplay and real multiworld testing remain to be completed.
+
+BMD Randomizer 1.2.5 — 2026-10-03
+=================================
+
+* New Random Weapon plans exclude the preceding weapon, starting with Sylph
+  Shooter. Regular pool: four choices; Admin pool: nine when current is in pool.
+  A-B-A is allowed. Existing saved/queued plans never reroll.
+* Restore the latest applied random weapon during three healthy Bunny gameplay
+  ticks after loading, then stop forcing equipment. Normal with Checks still
+  switches only through unlocked native pickups.
+* Bottom checks: "You got ITEM for PLAYER (GAME)." Top receipts: "You got ITEM
+  (Bunny/Chelsea) from PLAYER." Own checks/receipts: "You got ITEM (CAMPAIGN)."
+  Keep official names, hide numbered copy suffixes, format Nothing naturally.
+* Retry failed durable check writes without losing/deduplicating the native
+  event. Recover pending checks from saved boss defeats, including transitions.
+* Monitor heartbeat advances only after successful processing. Sustained errors
+  (five seconds), event overflow and monitor/guardian startup failures close
+  this launcher's game and explain restarting from the last in-game save.
+* One launcher per installation. Move heartbeat to Client_State/Monitoring/.
+  Atomic configuration/session writes retain validated mirror backups. Recovery
+  is logged; invalid primary and backup refuse session reset.
+* Session card distinguishes locally recorded/server-confirmed checks and
+  pending rewards. Disk logs rotate at 5 MiB with two archives. AP Console adds
+  Export Diagnostics (logs/settings/session state; no game assets/native saves).
+* Remove the obsolete simulated AP implementation; offline AP Test continues
+  through the same receipt/check handling as the live client.
+* APWorld 0.8.2: shorter spoiler-free descriptions, correct weapon duplicate
+  metadata and no-immediate-repeat policy; item IDs, locations and rules unchanged.
+
+Close the game and ALL older launcher windows before copying the update.
+Keep AP_Sessions, AP_TestSessions, Local_Save, Runtime and launcher_config.json.
+Confirm 1.2.5 in the title. Existing 0.8.0/0.8.1 seeds resume without regeneration.
+Install the included APWorld 0.8.2 for new generations. Older already-planned
+random rewards keep their old outcome, even if adjacent outcomes repeat.
+
+Automated tests cover official AP 0.6.7 generation/TLS protocol, native x86 hooks,
+failed-write recovery, backups, cross-process locking and reload windows.
+Windows gameplay, rendering and real process alerts still need live testing.
+
+Historical 1.2.4 — 2026-10-02
+=================================
+
+* Every new Random Weapon roll is independent, including the first five.
+  Repeats can occur immediately. Existing saved rolls never change.
+* Remove the legacy dialogue override and hard-coded fake delivery messages.
+  Achievements and story/item text now come from the game's original archive.
+  AP text uses private IDs with its own dispatcher; no ordinary IDs intercepted.
+* Normalize flagged boss states using the native 0x3FFFFF mask. Scripted final
+  fight death/rescue and pending revival paths are exempt from DeathLink.
+  Genuine combat deaths remain real; flag-only transitions no longer spam logs.
+* One connection banner: green connected, red disconnected/error, dark waiting.
+  Archipelago has compact controls/settings/check counts left, AP Console right.
+  Totals include the actual enabled item, weapon and boss locations per campaign.
+* Enable Cheats reveals Admin weapons, available only for Randomized mode.
+  It includes all ten native weapon modes for future rolls. Warning: extra modes
+  may malfunction or softlock. Turning cheats off affects future rolls only.
+* Shorter YAML explanations without campaign-ending spoilers or scripted-death
+  details. Elixir text simply says whether revivals trigger DeathLink.
+* Console distinguishes replayed receipt history from newly received items.
+  Explicit Disconnect ignores queued packets from the closed connection.
+
+APWorld stays 0.8.1. No seed regeneration or APWorld reinstall required.
+Keep AP_Sessions, AP_TestSessions, Local_Save, Runtime and launcher_config.json.
+Close game and ALL old launcher windows, copy in new files, launch RUN_ME.bat.
+Check version 1.2.4. Runtime is rebuilt and stale dialogue overrides cleared at
+the next game launch. Old already-journaled first-five results remain unchanged;
+future receipts use the new independent chooser even in an existing seed.
+
+Validation includes the logged flagged state sequence, all 200 native text IDs,
+alternate renderer dispatch, admin/Doll-ID isolation, cheat gating and replay.
+Windows gameplay/rendering still needs live verification of these changes.
+
+Historical 1.2.3 — 2026-10-02
+=================================
+
+* Bare archipelago.gg:port connects securely; TLS handshake retry and trusted
+  certificate bundle remove the need to enter the manual WSS workaround.
+* New AP Console: named room messages, outgoing/incoming packet summaries,
+  local checks/receipts, delay diagnostics, chat and player commands.
+* Native notifications: actual item/recipient for checks at bottom; actual
+  sender/item for receipts at top. No shared vanilla message-entry overwrites.
+* Weapon-check modes permit duplicate drops, including a currently equipped
+  weapon. Repeated checked/locked pickups are silent. Normal stays vanilla.
+  Normal with Checks still requires an in-game pickup to equip an AP unlock.
+* Worker-to-Tk logging/state updates now queue; UI packet handling defers when
+  the monitor holds the session lock. On-screen history is bounded.
+* Independent guardian closes only this launcher's game after launcher exit or
+  about 20 seconds of UI/monitor silence, logs and explains restart recovery.
+  Healthy network disconnects keep offline checks; sleep/resume gets grace.
+* RUN_ME.bat launches without a persistent command window. Startup/uncaught
+  errors are kept in launcher_errors.log; AP Console has ap_console.log.
+
+APWorld remains 0.8.1 with unchanged rules, IDs, options and seed contract.
+Existing rooms, seeds and save/receipt journals remain compatible.
+
+Upgrade: close game and ALL old launcher windows, overlay this folder's files
+onto the existing launcher folder, keep saves/session directories/config, run
+INSTALL_DEPENDENCIES.bat, then RUN_ME.bat. Verify 1.2.3 in the window title.
+No seed regeneration or APWorld reinstall is required for this client update.
+
+Automated protocol/memory/emulator checks pass; actual Windows gameplay,
+windowless startup and guardian OS behavior still need live verification.
+1.2.8 / APWorld 0.8.3 — Location Map prototype
+============================================
+- New Location Map tab. Extract map artwork and campaign-specific room geometry
+  from the player's original bmddat.dat into the client data cache, read-only.
+  No extracted artwork or new dependency is included in the download.
+- Flashing green/red item dots use the exact shared APWorld access/escape rules.
+  Bosses use diamonds at their existing room locations. Rewards stay hidden.
+- Yellow hint outlines use Get/SetNotify and slot-filtered Hint packets. Scouts
+  used for pickup naming do not become hints. No automatic hint purchases.
+- Hide excluded campaign maps, remove collected markers, restore per-campaign
+  counts here, and place variable-location Bunny weapon checks in a separate strip.
+- Isolate native map inventory on profile changes/reloads; do not block the GUI
+  on game/session locks. Map extraction runs in a worker; display errors do not
+  interrupt the gameplay monitor. Ignore memory failures during normal game exit.
+- APWorld, requirements, IDs, native hooks, message formatting and save format
+  are unchanged. Existing seeds need no regeneration. Popup coloring is pending.
+1.2.9 / APWorld 0.8.3 — Location Map marker polish
+=================================================
+- Center checks in their rooms instead of projecting native pickup coordinates.
+  Multiple item/boss checks share a compact, evenly spaced centered group along
+  the room's longer axis. Recenter remaining checks after collection.
+- Equal screen-size dots/diamonds, snapped to pixels, with a dark border and
+  softer green/red flashing. Remove the glow; retain thin yellow hint outlines.
+- Requirements, hint protocol, rewards, native hooks, saves and APWorld unchanged.
+  The requested in-game popup text coloring remains pending.

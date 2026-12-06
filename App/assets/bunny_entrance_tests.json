@@ -1,0 +1,8538 @@
+{
+  "format": 1,
+  "source": "Manual Bunny tests, 2026-10-17; confirmations incorporated in entrance_world.py",
+  "entries": [
+    {
+      "key": "0:000:t1:s0",
+      "gamemode": 0,
+      "room": 0,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 2,
+      "tiles": [
+        [
+          59,
+          3
+        ],
+        [
+          59,
+          4
+        ],
+        [
+          59,
+          5
+        ],
+        [
+          59,
+          6
+        ]
+      ],
+      "arrival": [
+        1856,
+        144
+      ],
+      "span": [
+        6816,
+        6912
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:002:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 0 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can enter 1 and 2 no requirements. to enter 3 you need wall jump + already having been in one of the following rooms 12-24 or 85",
+        "notes": "might be repeated problem but if you are exiting going right and go to this room or maybe all normally left facing rooms, you end up instantly reentering.. this might be a sign to match left/right properly, or just be a cost of this working."
+      }
+    },
+    {
+      "key": "0:000:t5:s0",
+      "gamemode": 0,
+      "room": 0,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 1,
+      "tiles": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "arrival": [
+        32,
+        224
+      ],
+      "span": [
+        6880,
+        7008
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:001:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 0 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can enter 1 and 2 no requirements. to enter 3 you need wall jump + already having been in one of the following rooms 12-24 or 85",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:000:t8:s0",
+      "gamemode": 0,
+      "room": 0,
+      "number": 3,
+      "tag": 8,
+      "segment": 0,
+      "direction": "Up",
+      "destination": 23,
+      "tiles": [
+        [
+          28,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "arrival": [
+        944,
+        32
+      ],
+      "span": [
+        7296,
+        7392
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:023:t4:s0"
+      ],
+      "label": "Bunny \u00b7 Room 0 \u00b7 Exit 3 \u00b7 Up",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can enter 1 and 2 no requirements. to enter 3 you need wall jump + already having been in one of the following rooms 12-24 or 85",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:001:t2:s0",
+      "gamemode": 0,
+      "room": 1,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 0,
+      "tiles": [
+        [
+          39,
+          5
+        ],
+        [
+          39,
+          6
+        ],
+        [
+          39,
+          7
+        ],
+        [
+          39,
+          8
+        ],
+        [
+          39,
+          9
+        ]
+      ],
+      "arrival": [
+        1216,
+        224
+      ],
+      "span": [
+        6880,
+        7008
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:000:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 1 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 1 easily entered from here\nexit 2 requires either having been in room 13 already, OR two time powerups",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:001:t5:s0",
+      "gamemode": 0,
+      "room": 1,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 12,
+      "tiles": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "arrival": [
+        32,
+        240
+      ],
+      "span": [
+        6944,
+        6976
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:012:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 1 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 2 is re-enterable, exit 1 requires having been in room 13",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:002:t2:s0",
+      "gamemode": 0,
+      "room": 2,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 3,
+      "tiles": [
+        [
+          79,
+          11
+        ],
+        [
+          79,
+          12
+        ]
+      ],
+      "arrival": [
+        2496,
+        368
+      ],
+      "span": [
+        7072,
+        7104
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:003:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 2 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can reach both exits",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:002:t5:s0",
+      "gamemode": 0,
+      "room": 2,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 0,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "arrival": [
+        32,
+        144
+      ],
+      "span": [
+        6816,
+        6912
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:000:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 2 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can reach both exits",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:003:t1:s0",
+      "gamemode": 0,
+      "room": 3,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 38,
+      "tiles": [
+        [
+          19,
+          20
+        ],
+        [
+          19,
+          21
+        ]
+      ],
+      "arrival": [
+        576,
+        656
+      ],
+      "span": [
+        6464,
+        6496
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:038:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 3 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind purple door",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:003:t3:s0",
+      "gamemode": 0,
+      "room": 3,
+      "number": 2,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 11,
+      "tiles": [
+        [
+          19,
+          64
+        ],
+        [
+          19,
+          65
+        ]
+      ],
+      "arrival": [
+        576,
+        2064
+      ],
+      "span": [
+        7872,
+        7904
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:011:t5:s1"
+      ],
+      "label": "Bunny \u00b7 Room 3 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind red orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:003:t5:s0",
+      "gamemode": 0,
+      "room": 3,
+      "number": 3,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 7,
+      "tiles": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "arrival": [
+        32,
+        224
+      ],
+      "span": [
+        6016,
+        6080
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:007:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 3 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can enter 3, 4, 5 no problem, requires purple orb for exit 1, having been in room 13 for exit 2b going to room 11 exit 2, and then red orb for 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:003:t6:s0",
+      "gamemode": 0,
+      "room": 3,
+      "number": 4,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 2,
+      "tiles": [
+        [
+          0,
+          39
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "arrival": [
+        32,
+        1264
+      ],
+      "span": [
+        7072,
+        7104
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:002:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 3 \u00b7 Exit 4 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can enter 3, 4, 5 no problem, requires purple orb for exit 1, having been in room 13 for exit 2b going to room 11 exit 2, and then red orb for 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:003:t7:s0",
+      "gamemode": 0,
+      "room": 3,
+      "number": 5,
+      "tag": 7,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 4,
+      "tiles": [
+        [
+          0,
+          63
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "arrival": [
+        32,
+        2032
+      ],
+      "span": [
+        7840,
+        7872
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:004:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 3 \u00b7 Exit 5 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can enter 3, 4, 5 no problem, requires purple orb for exit 1, having been in room 13 for exit 2b going to room 11 exit 2, and then red orb for 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:003:arrival:0:011:t5:s0",
+      "gamemode": 0,
+      "room": 3,
+      "number": 1,
+      "tag": null,
+      "segment": null,
+      "direction": "Right",
+      "destination": null,
+      "tiles": [],
+      "arrival": [
+        576,
+        1888
+      ],
+      "shared_slot": false,
+      "arrival_only": true,
+      "source": "0:011:t5:s0",
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 3 \u00b7 Arrival 1 \u00b7 Right (no return door)",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "this DOES have a return door going to room 11 exit 2 it just might be the same trigger? if so we will need to scan for y position when moving. requires room 13 to enter or exit, otherwise softlock\n\ncan enter 3, 4, 5 no problem, requires purple orb for exit 1, red orb for 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:004:t2:s0",
+      "gamemode": 0,
+      "room": 4,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 3,
+      "tiles": [
+        [
+          19,
+          7
+        ],
+        [
+          19,
+          8
+        ]
+      ],
+      "arrival": [
+        576,
+        240
+      ],
+      "span": [
+        7840,
+        7872
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:003:t7:s0"
+      ],
+      "label": "Bunny \u00b7 Room 4 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all exits are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:004:t5:s0",
+      "gamemode": 0,
+      "room": 4,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 5,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "arrival": [
+        32,
+        304
+      ],
+      "span": [
+        7904,
+        7936
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:005:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 4 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all exits are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:005:t1:s0",
+      "gamemode": 0,
+      "room": 5,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 4,
+      "tiles": [
+        [
+          39,
+          9
+        ],
+        [
+          39,
+          10
+        ]
+      ],
+      "arrival": [
+        1216,
+        304
+      ],
+      "span": [
+        7904,
+        7936
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:004:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 5 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "both are open once boss is killed\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:005:t5:s0",
+      "gamemode": 0,
+      "room": 5,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 6,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "arrival": [
+        32,
+        304
+      ],
+      "span": [
+        7904,
+        7936
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:006:t1:s1"
+      ],
+      "label": "Bunny \u00b7 Room 5 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "48",
+        "dy": "48",
+        "routes": "both are open once boss is killed",
+        "notes": "kills instantly, with x offset 48 it works and boss starts normally. NOT a softlock with proper offset"
+      }
+    },
+    {
+      "key": "0:005:arrival:0:006:t1:s0",
+      "gamemode": 0,
+      "room": 5,
+      "number": 1,
+      "tag": null,
+      "segment": null,
+      "direction": "Left",
+      "destination": null,
+      "tiles": [],
+      "arrival": [
+        32,
+        96
+      ],
+      "shared_slot": false,
+      "arrival_only": true,
+      "source": "0:006:t1:s0",
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 5 \u00b7 Arrival 1 \u00b7 Left (no return door)",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "not valid. ",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:006:t1:s0",
+      "gamemode": 0,
+      "room": 6,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 5,
+      "tiles": [
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          3
+        ]
+      ],
+      "arrival": [
+        576,
+        80
+      ],
+      "span": [
+        7680,
+        7712
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 6 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "not valid. TECHNICALLY an exit but you cannot reach under any circumstance.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:006:t1:s1",
+      "gamemode": 0,
+      "room": 6,
+      "number": 2,
+      "tag": 1,
+      "segment": 1,
+      "direction": "Right",
+      "destination": 5,
+      "tiles": [
+        [
+          19,
+          9
+        ],
+        [
+          19,
+          10
+        ]
+      ],
+      "arrival": [
+        576,
+        304
+      ],
+      "span": [
+        7904,
+        7936
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:005:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 6 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 2 is always accessible",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:007:t1:s0",
+      "gamemode": 0,
+      "room": 7,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 3,
+      "tiles": [
+        [
+          39,
+          6
+        ],
+        [
+          39,
+          7
+        ],
+        [
+          39,
+          8
+        ]
+      ],
+      "arrival": [
+        1216,
+        224
+      ],
+      "span": [
+        6016,
+        6080
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:003:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 7 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 1 is returnable, exit 2 requires 1 time powerup",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:007:t5:s0",
+      "gamemode": 0,
+      "room": 7,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 8,
+      "tiles": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "arrival": [
+        32,
+        272
+      ],
+      "span": [
+        6080,
+        6112
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:008:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 7 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 2 is returnable, exit 1 requires 1 time powerup\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:008:t1:s0",
+      "gamemode": 0,
+      "room": 8,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 7,
+      "tiles": [
+        [
+          19,
+          36
+        ],
+        [
+          19,
+          37
+        ]
+      ],
+      "arrival": [
+        576,
+        1168
+      ],
+      "span": [
+        6080,
+        6112
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:007:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 8 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "both exits are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:008:t2:s0",
+      "gamemode": 0,
+      "room": 8,
+      "number": 2,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 9,
+      "tiles": [
+        [
+          19,
+          8
+        ],
+        [
+          19,
+          9
+        ]
+      ],
+      "arrival": [
+        576,
+        272
+      ],
+      "span": [
+        5184,
+        5216
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:009:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 8 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "both exits are open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:009:t1:s0",
+      "gamemode": 0,
+      "room": 9,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 10,
+      "tiles": [
+        [
+          39,
+          7
+        ],
+        [
+          39,
+          8
+        ]
+      ],
+      "arrival": [
+        1216,
+        240
+      ],
+      "span": [
+        5152,
+        5184
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:010:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 9 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "-48",
+        "dy": "0",
+        "routes": "with -48 offset you can spawn properly, exiting requires killing the boss which requires running sandals and gears to the past.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:009:t5:s0",
+      "gamemode": 0,
+      "room": 9,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 8,
+      "tiles": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "arrival": [
+        32,
+        272
+      ],
+      "span": [
+        5184,
+        5216
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:008:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 9 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "with -48 offset you can spawn properly, exiting requires killing the boss which requires running sandals and gears to the past.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:010:t5:s0",
+      "gamemode": 0,
+      "room": 10,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 9,
+      "tiles": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "arrival": [
+        32,
+        240
+      ],
+      "span": [
+        5152,
+        5184
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:009:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 10 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open completely",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:011:t3:s0",
+      "gamemode": 0,
+      "room": 11,
+      "number": 1,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 81,
+      "tiles": [
+        [
+          19,
+          17
+        ],
+        [
+          19,
+          18
+        ]
+      ],
+      "arrival": [
+        576,
+        560
+      ],
+      "span": [
+        8160,
+        8192
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:081:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 11 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "this is a one way exit, unless there is a loop you cannot return once you leave. you DO have the chance to turn around though. this is a good loop room to go back to somewhere you have already gone to.\n\nexit 4 requires green orb, rest are open aside from the exit 1 issue.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:011:t5:s0",
+      "gamemode": 0,
+      "room": 11,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 3,
+      "tiles": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "arrival": [
+        32,
+        80
+      ],
+      "span": [
+        7680,
+        7712
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 11 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 1 is not accessible, 2 and 3 are always, and 4 requires green orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:011:t5:s1",
+      "gamemode": 0,
+      "room": 11,
+      "number": 3,
+      "tag": 5,
+      "segment": 1,
+      "direction": "Left",
+      "destination": 3,
+      "tiles": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "arrival": [
+        32,
+        272
+      ],
+      "span": [
+        7872,
+        7904
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:003:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 11 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 1 is not accessible, 2 and 3 are always, and 4 requires green orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:011:t6:s0",
+      "gamemode": 0,
+      "room": 11,
+      "number": 4,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 72,
+      "tiles": [
+        [
+          0,
+          38
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "arrival": [
+        32,
+        1232
+      ],
+      "span": [
+        8832,
+        8864
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:072:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 11 \u00b7 Exit 4 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind green orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:012:t1:s0",
+      "gamemode": 0,
+      "room": 12,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 1,
+      "tiles": [
+        [
+          19,
+          49
+        ],
+        [
+          19,
+          50
+        ]
+      ],
+      "arrival": [
+        576,
+        1584
+      ],
+      "span": [
+        6944,
+        6976
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:001:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 12 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "1, 5 are always open, 2 requires having been in room 24 first, 3 requires gears or wall jump, 6 requires purple orb, 4 requires red orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:012:t2:s0",
+      "gamemode": 0,
+      "room": 12,
+      "number": 2,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 24,
+      "tiles": [
+        [
+          19,
+          73
+        ],
+        [
+          19,
+          74
+        ],
+        [
+          19,
+          75
+        ]
+      ],
+      "arrival": [
+        576,
+        2368
+      ],
+      "span": [
+        7712,
+        7776
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:024:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 12 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "1, 5 are always open 3 requires gears, 6 requires purple orb, 4 requires red orb.\n\ncoming FROM exit 2, you reach dead end unless you visit room 24. this is fine as long as backtracking allows you to reach room 24, then this opens and its no problem. you can reenter exit 2 easy",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:012:t3:s0",
+      "gamemode": 0,
+      "room": 12,
+      "number": 3,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 15,
+      "tiles": [
+        [
+          19,
+          16
+        ],
+        [
+          19,
+          17
+        ]
+      ],
+      "arrival": [
+        576,
+        528
+      ],
+      "span": [
+        5888,
+        5920
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:015:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 12 \u00b7 Exit 3 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "1, 5 are always open, 2 requires having been in room 24 first, 3 requires gears, 6 requires purple orb, 4 requires red orb\n\nyou need to be able to turn around or wall jump to continue",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:012:t5:s0",
+      "gamemode": 0,
+      "room": 12,
+      "number": 4,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 25,
+      "tiles": [
+        [
+          0,
+          79
+        ],
+        [
+          0,
+          80
+        ]
+      ],
+      "arrival": [
+        32,
+        2544
+      ],
+      "span": [
+        7904,
+        7936
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:025:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 12 \u00b7 Exit 4 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "spawn behind red orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:012:t6:s0",
+      "gamemode": 0,
+      "room": 12,
+      "number": 5,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 13,
+      "tiles": [
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          34
+        ],
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          36
+        ]
+      ],
+      "arrival": [
+        32,
+        1104
+      ],
+      "span": [
+        6432,
+        6528
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:013:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 12 \u00b7 Exit 5 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "1, 5 are always open, 2 requires having been in room 24 first, 3 requires gears or wall jump, 6 requires purple orb, 4 requires red orb\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:012:t7:s0",
+      "gamemode": 0,
+      "room": 12,
+      "number": 6,
+      "tag": 7,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 16,
+      "tiles": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "arrival": [
+        32,
+        240
+      ],
+      "span": [
+        5600,
+        5632
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:016:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 12 \u00b7 Exit 6 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "spawn behind purple door",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:013:t1:s0",
+      "gamemode": 0,
+      "room": 13,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 12,
+      "tiles": [
+        [
+          39,
+          5
+        ],
+        [
+          39,
+          6
+        ],
+        [
+          39,
+          7
+        ],
+        [
+          39,
+          8
+        ]
+      ],
+      "arrival": [
+        1216,
+        208
+      ],
+      "span": [
+        6432,
+        6528
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:012:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 13 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "both are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:013:t5:s0",
+      "gamemode": 0,
+      "room": 13,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 14,
+      "tiles": [
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "arrival": [
+        32,
+        368
+      ],
+      "span": [
+        6624,
+        6656
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:014:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 13 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "both are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:014:t1:s0",
+      "gamemode": 0,
+      "room": 14,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 13,
+      "tiles": [
+        [
+          39,
+          11
+        ],
+        [
+          39,
+          12
+        ]
+      ],
+      "arrival": [
+        1216,
+        368
+      ],
+      "span": [
+        6624,
+        6656
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:013:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 14 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:015:t5:s0",
+      "gamemode": 0,
+      "room": 15,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 12,
+      "tiles": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "arrival": [
+        32,
+        48
+      ],
+      "span": [
+        5856,
+        5888
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:012:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 15 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:016:t1:s0",
+      "gamemode": 0,
+      "room": 16,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 12,
+      "tiles": [
+        [
+          19,
+          49
+        ],
+        [
+          19,
+          50
+        ]
+      ],
+      "arrival": [
+        576,
+        1584
+      ],
+      "span": [
+        5600,
+        5632
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:012:t7:s0"
+      ],
+      "label": "Bunny \u00b7 Room 16 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all exits are reachable",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:016:t2:s0",
+      "gamemode": 0,
+      "room": 16,
+      "number": 2,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 18,
+      "tiles": [
+        [
+          19,
+          8
+        ],
+        [
+          19,
+          9
+        ],
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "arrival": [
+        576,
+        304
+      ],
+      "span": [
+        4288,
+        4384
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:018:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 16 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all exits are reachable\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:016:t5:s0",
+      "gamemode": 0,
+      "room": 16,
+      "number": 3,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 17,
+      "tiles": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          25
+        ]
+      ],
+      "arrival": [
+        32,
+        752
+      ],
+      "span": [
+        4736,
+        4832
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:017:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 16 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all exits are reachable\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:017:t1:s0",
+      "gamemode": 0,
+      "room": 17,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 16,
+      "tiles": [
+        [
+          19,
+          7
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          19,
+          9
+        ],
+        [
+          19,
+          10
+        ]
+      ],
+      "arrival": [
+        576,
+        272
+      ],
+      "span": [
+        4704,
+        4800
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:016:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 17 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all exits are reachable\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:018:t3:s0",
+      "gamemode": 0,
+      "room": 18,
+      "number": 1,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 19,
+      "tiles": [
+        [
+          59,
+          5
+        ],
+        [
+          59,
+          6
+        ],
+        [
+          59,
+          7
+        ],
+        [
+          59,
+          8
+        ]
+      ],
+      "arrival": [
+        1856,
+        208
+      ],
+      "span": [
+        4192,
+        4288
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:019:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 18 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "2 and 1 are reachable, 3 requires wall jump",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:018:t5:s0",
+      "gamemode": 0,
+      "room": 18,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 16,
+      "tiles": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        304
+      ],
+      "span": [
+        4288,
+        4384
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:016:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 18 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "2 and 1 are reachable, 3 requires wall jump\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:018:t8:s0",
+      "gamemode": 0,
+      "room": 18,
+      "number": 3,
+      "tag": 8,
+      "segment": 0,
+      "direction": "Up",
+      "destination": 20,
+      "tiles": [
+        [
+          21,
+          0
+        ],
+        [
+          22,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ],
+      "arrival": [
+        720,
+        32
+      ],
+      "span": [
+        5152,
+        5248
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:020:t4:s0"
+      ],
+      "label": "Bunny \u00b7 Room 18 \u00b7 Exit 3 \u00b7 Up",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "2 and 1 are reachable, 3 requires wall jump. coming from 3 is interesting because if you forgot to grab walljump in prior room you are softlocked, if we add forced loops this is a good time maybe.\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:019:t2:s0",
+      "gamemode": 0,
+      "room": 19,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 22,
+      "tiles": [
+        [
+          39,
+          2
+        ],
+        [
+          39,
+          3
+        ],
+        [
+          39,
+          4
+        ],
+        [
+          39,
+          5
+        ]
+      ],
+      "arrival": [
+        1216,
+        112
+      ],
+      "span": [
+        4096,
+        4192
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:022:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 19 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are reachable",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:019:t4:s0",
+      "gamemode": 0,
+      "room": 19,
+      "number": 2,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 23,
+      "tiles": [
+        [
+          29,
+          13
+        ],
+        [
+          30,
+          13
+        ],
+        [
+          31,
+          13
+        ],
+        [
+          32,
+          13
+        ]
+      ],
+      "arrival": [
+        976,
+        384
+      ],
+      "span": [
+        7328,
+        7424
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:023:t8:s0"
+      ],
+      "label": "Bunny \u00b7 Room 19 \u00b7 Exit 2 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are reachable, this one is weird and requires wall jump to actually get into the room from this exit",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:019:t5:s0",
+      "gamemode": 0,
+      "room": 19,
+      "number": 3,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 18,
+      "tiles": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "arrival": [
+        32,
+        208
+      ],
+      "span": [
+        4192,
+        4288
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:018:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 19 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are reachable\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:020:t2:s0",
+      "gamemode": 0,
+      "room": 20,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 21,
+      "tiles": [
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          4
+        ]
+      ],
+      "arrival": [
+        576,
+        112
+      ],
+      "span": [
+        3232,
+        3264
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:021:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 20 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind yellow orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:020:t4:s0",
+      "gamemode": 0,
+      "room": 20,
+      "number": 2,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 18,
+      "tiles": [
+        [
+          1,
+          27
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          3,
+          27
+        ],
+        [
+          4,
+          27
+        ]
+      ],
+      "arrival": [
+        80,
+        832
+      ],
+      "span": [
+        5152,
+        5248
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:018:t8:s0"
+      ],
+      "label": "Bunny \u00b7 Room 20 \u00b7 Exit 2 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires wall jump to actually enter from 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:021:t5:s0",
+      "gamemode": 0,
+      "room": 21,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 20,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "arrival": [
+        32,
+        112
+      ],
+      "span": [
+        3232,
+        3264
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:020:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 21 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:022:t5:s0",
+      "gamemode": 0,
+      "room": 22,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 19,
+      "tiles": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "arrival": [
+        32,
+        112
+      ],
+      "span": [
+        4096,
+        4192
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:019:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 22 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:023:t1:s0",
+      "gamemode": 0,
+      "room": 23,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 85,
+      "tiles": [
+        [
+          19,
+          53
+        ],
+        [
+          19,
+          54
+        ]
+      ],
+      "arrival": [
+        576,
+        1712
+      ],
+      "span": [
+        6176,
+        6208
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:085:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 23 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:023:t4:s0",
+      "gamemode": 0,
+      "room": 23,
+      "number": 2,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 0,
+      "tiles": [
+        [
+          8,
+          69
+        ],
+        [
+          9,
+          69
+        ],
+        [
+          10,
+          69
+        ],
+        [
+          11,
+          69
+        ]
+      ],
+      "arrival": [
+        304,
+        2176
+      ],
+      "span": [
+        7296,
+        7392
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:000:t8:s0"
+      ],
+      "label": "Bunny \u00b7 Room 23 \u00b7 Exit 2 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open, but requires wall jump to actually make it into room from exit 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:023:t8:s0",
+      "gamemode": 0,
+      "room": 23,
+      "number": 3,
+      "tag": 8,
+      "segment": 0,
+      "direction": "Up",
+      "destination": 19,
+      "tiles": [
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "arrival": [
+        336,
+        32
+      ],
+      "span": [
+        7328,
+        7424
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:019:t4:s0"
+      ],
+      "label": "Bunny \u00b7 Room 23 \u00b7 Exit 3 \u00b7 Up",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:024:t2:s0",
+      "gamemode": 0,
+      "room": 24,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 35,
+      "tiles": [
+        [
+          39,
+          9
+        ],
+        [
+          39,
+          10
+        ]
+      ],
+      "arrival": [
+        1216,
+        304
+      ],
+      "span": [
+        7904,
+        7936
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:035:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 24 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:024:t5:s0",
+      "gamemode": 0,
+      "room": 24,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 12,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "arrival": [
+        32,
+        128
+      ],
+      "span": [
+        7712,
+        7776
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:012:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 24 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:025:t1:s0",
+      "gamemode": 0,
+      "room": 25,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 12,
+      "tiles": [
+        [
+          59,
+          9
+        ],
+        [
+          59,
+          10
+        ]
+      ],
+      "arrival": [
+        1856,
+        304
+      ],
+      "span": [
+        7904,
+        7936
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:012:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 25 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:025:t5:s0",
+      "gamemode": 0,
+      "room": 25,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 26,
+      "tiles": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "arrival": [
+        32,
+        208
+      ],
+      "span": [
+        7776,
+        7872
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:026:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 25 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:026:t1:s0",
+      "gamemode": 0,
+      "room": 26,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 25,
+      "tiles": [
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          6
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          19,
+          8
+        ]
+      ],
+      "arrival": [
+        576,
+        208
+      ],
+      "span": [
+        7776,
+        7872
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:025:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 26 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open, but 2 is a one way, no way to come back",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:026:t4:s0",
+      "gamemode": 0,
+      "room": 26,
+      "number": 2,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 28,
+      "tiles": [
+        [
+          9,
+          111
+        ],
+        [
+          10,
+          111
+        ]
+      ],
+      "arrival": [
+        304,
+        3520
+      ],
+      "span": [
+        2208,
+        2240
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:028:t8:s0"
+      ],
+      "label": "Bunny \u00b7 Room 26 \u00b7 Exit 2 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "cannot enter from this direction completely dead",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:026:t5:s0",
+      "gamemode": 0,
+      "room": 26,
+      "number": 3,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 27,
+      "tiles": [
+        [
+          0,
+          60
+        ],
+        [
+          0,
+          61
+        ]
+      ],
+      "arrival": [
+        32,
+        1936
+      ],
+      "span": [
+        9536,
+        9568
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:027:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 26 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open, but 2 is a one way, no way to come back",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:027:t1:s0",
+      "gamemode": 0,
+      "room": 27,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 26,
+      "tiles": [
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          19,
+          5
+        ]
+      ],
+      "arrival": [
+        576,
+        128
+      ],
+      "span": [
+        9504,
+        9568
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:026:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 27 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:028:t2:s0",
+      "gamemode": 0,
+      "room": 28,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 29,
+      "tiles": [
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          6
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          19,
+          8
+        ]
+      ],
+      "arrival": [
+        576,
+        208
+      ],
+      "span": [
+        11360,
+        11456
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:029:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 28 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:028:t8:s0",
+      "gamemode": 0,
+      "room": 28,
+      "number": 2,
+      "tag": 8,
+      "segment": 0,
+      "direction": "Up",
+      "destination": 26,
+      "tiles": [
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "arrival": [
+        304,
+        32
+      ],
+      "span": [
+        2208,
+        2240
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:026:t4:s0"
+      ],
+      "label": "Bunny \u00b7 Room 28 \u00b7 Exit 2 \u00b7 Up",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:029:t2:s0",
+      "gamemode": 0,
+      "room": 29,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 30,
+      "tiles": [
+        [
+          39,
+          9
+        ],
+        [
+          39,
+          10
+        ]
+      ],
+      "arrival": [
+        1216,
+        304
+      ],
+      "span": [
+        11488,
+        11520
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:030:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 29 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:029:t5:s0",
+      "gamemode": 0,
+      "room": 29,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 28,
+      "tiles": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "arrival": [
+        32,
+        208
+      ],
+      "span": [
+        11360,
+        11456
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:028:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 29 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:030:t2:s0",
+      "gamemode": 0,
+      "room": 30,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 31,
+      "tiles": [
+        [
+          39,
+          9
+        ],
+        [
+          39,
+          10
+        ]
+      ],
+      "arrival": [
+        1216,
+        304
+      ],
+      "span": [
+        11488,
+        11520
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:031:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 30 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "-32",
+        "dy": "0",
+        "routes": "with -32 x offset open room.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:030:t5:s0",
+      "gamemode": 0,
+      "room": 30,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 29,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "arrival": [
+        32,
+        304
+      ],
+      "span": [
+        11488,
+        11520
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:029:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 30 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:031:t5:s0",
+      "gamemode": 0,
+      "room": 31,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 30,
+      "tiles": [
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          24
+        ]
+      ],
+      "arrival": [
+        32,
+        752
+      ],
+      "span": [
+        11488,
+        11520
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:030:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 31 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:031:t8:s0",
+      "gamemode": 0,
+      "room": 31,
+      "number": 2,
+      "tag": 8,
+      "segment": 0,
+      "direction": "Up",
+      "destination": 32,
+      "tiles": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "arrival": [
+        160,
+        32
+      ],
+      "span": [
+        5216,
+        5344
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:032:t4:s0"
+      ],
+      "label": "Bunny \u00b7 Room 31 \u00b7 Exit 2 \u00b7 Up",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:032:t3:s0",
+      "gamemode": 0,
+      "room": 32,
+      "number": 1,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 34,
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          19,
+          12
+        ]
+      ],
+      "arrival": [
+        576,
+        352
+      ],
+      "span": [
+        9728,
+        9792
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:034:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 32 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:032:t4:s0",
+      "gamemode": 0,
+      "room": 32,
+      "number": 2,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 31,
+      "tiles": [
+        [
+          3,
+          41
+        ],
+        [
+          4,
+          41
+        ],
+        [
+          5,
+          41
+        ],
+        [
+          6,
+          41
+        ],
+        [
+          7,
+          41
+        ]
+      ],
+      "arrival": [
+        160,
+        1280
+      ],
+      "span": [
+        5216,
+        5344
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:031:t8:s0"
+      ],
+      "label": "Bunny \u00b7 Room 32 \u00b7 Exit 2 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:032:t5:s0",
+      "gamemode": 0,
+      "room": 32,
+      "number": 3,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 33,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "arrival": [
+        32,
+        352
+      ],
+      "span": [
+        9728,
+        9792
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:033:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 32 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:033:t1:s0",
+      "gamemode": 0,
+      "room": 33,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 32,
+      "tiles": [
+        [
+          39,
+          10
+        ],
+        [
+          39,
+          11
+        ],
+        [
+          39,
+          12
+        ]
+      ],
+      "arrival": [
+        1216,
+        352
+      ],
+      "span": [
+        9728,
+        9792
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:032:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 33 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:034:t2:s0",
+      "gamemode": 0,
+      "room": 34,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 35,
+      "tiles": [
+        [
+          19,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          3
+        ]
+      ],
+      "arrival": [
+        576,
+        64
+      ],
+      "span": [
+        9440,
+        9504
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:035:t7:s0"
+      ],
+      "label": "Bunny \u00b7 Room 34 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:034:t5:s0",
+      "gamemode": 0,
+      "room": 34,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 32,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "arrival": [
+        32,
+        352
+      ],
+      "span": [
+        9728,
+        9792
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:032:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 34 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:035:t2:s0",
+      "gamemode": 0,
+      "room": 35,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 36,
+      "tiles": [
+        [
+          19,
+          46
+        ],
+        [
+          19,
+          47
+        ]
+      ],
+      "arrival": [
+        576,
+        1488
+      ],
+      "span": [
+        9088,
+        9120
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:036:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 35 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all open except for 3 which requires green orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:035:t5:s0",
+      "gamemode": 0,
+      "room": 35,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 24,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "arrival": [
+        32,
+        304
+      ],
+      "span": [
+        7904,
+        7936
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:024:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 35 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all open except for 3 which requires green orb\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:035:t6:s0",
+      "gamemode": 0,
+      "room": 35,
+      "number": 3,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 37,
+      "tiles": [
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          34
+        ]
+      ],
+      "arrival": [
+        32,
+        1056
+      ],
+      "span": [
+        8640,
+        8704
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:037:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 35 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "behind green orb",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:035:t7:s0",
+      "gamemode": 0,
+      "room": 35,
+      "number": 4,
+      "tag": 7,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 34,
+      "tiles": [
+        [
+          0,
+          57
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          0,
+          59
+        ]
+      ],
+      "arrival": [
+        32,
+        1856
+      ],
+      "span": [
+        9440,
+        9504
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:034:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 35 \u00b7 Exit 4 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all open except for 3 which requires green orb\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:036:t1:s0",
+      "gamemode": 0,
+      "room": 36,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 84,
+      "tiles": [
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          19,
+          5
+        ]
+      ],
+      "arrival": [
+        576,
+        112
+      ],
+      "span": [
+        9024,
+        9120
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:084:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 36 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires having been in one of rooms 72-79 or 83, 84 to get to exit 2. it also requires walljump to enter exit 1",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:036:t5:s0",
+      "gamemode": 0,
+      "room": 36,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 35,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "arrival": [
+        32,
+        128
+      ],
+      "span": [
+        9056,
+        9120
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:035:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 36 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires having been in one of rooms 72-79 or 83, 84 to get to exit 1 as well as walljump",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:037:t1:s0",
+      "gamemode": 0,
+      "room": 37,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 35,
+      "tiles": [
+        [
+          79,
+          3
+        ],
+        [
+          79,
+          4
+        ],
+        [
+          79,
+          5
+        ],
+        [
+          79,
+          6
+        ]
+      ],
+      "arrival": [
+        2496,
+        144
+      ],
+      "span": [
+        8608,
+        8704
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:035:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 37 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:038:t2:s0",
+      "gamemode": 0,
+      "room": 38,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 39,
+      "tiles": [
+        [
+          39,
+          6
+        ],
+        [
+          39,
+          7
+        ]
+      ],
+      "arrival": [
+        1216,
+        208
+      ],
+      "span": [
+        6464,
+        6496
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:039:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 38 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:038:t5:s0",
+      "gamemode": 0,
+      "room": 38,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 3,
+      "tiles": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "arrival": [
+        32,
+        208
+      ],
+      "span": [
+        6464,
+        6496
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:003:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 38 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:039:t3:s0",
+      "gamemode": 0,
+      "room": 39,
+      "number": 1,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 41,
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          19,
+          12
+        ]
+      ],
+      "arrival": [
+        576,
+        352
+      ],
+      "span": [
+        5696,
+        5760
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:041:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 39 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "room 3 is open, but if you go to it, you cannot go back to 2 or 1 unless you have 1 time powerup or wall jump. 2 is also accessible from exit 1 as well",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:039:t5:s0",
+      "gamemode": 0,
+      "room": 39,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 40,
+      "tiles": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "arrival": [
+        32,
+        96
+      ],
+      "span": [
+        5440,
+        5504
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:040:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 39 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "you can get to any exit from 2, but if you go to 3 you need wall jump or 1 time powerup to go back to 2 or 1.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:039:t6:s0",
+      "gamemode": 0,
+      "room": 39,
+      "number": 3,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 38,
+      "tiles": [
+        [
+          0,
+          34
+        ],
+        [
+          0,
+          35
+        ]
+      ],
+      "arrival": [
+        32,
+        1104
+      ],
+      "span": [
+        6464,
+        6496
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:038:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 39 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "you can go back through exit 3, but you require wall jump or 1 time powerup to get to 2 or 1",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:039:arrival:0:042:t4:s0",
+      "gamemode": 0,
+      "room": 39,
+      "number": 1,
+      "tag": null,
+      "segment": null,
+      "direction": "Up",
+      "destination": null,
+      "tiles": [],
+      "arrival": [
+        288,
+        32
+      ],
+      "shared_slot": false,
+      "arrival_only": true,
+      "source": "0:042:t4:s0",
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 39 \u00b7 Arrival 1 \u00b7 Up (no return door)",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "you can get to any exit from here, but you cannot get from 3 to 2 or 1 without wall jump or 1 time powerup",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:040:t1:s0",
+      "gamemode": 0,
+      "room": 40,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 39,
+      "tiles": [
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          4
+        ]
+      ],
+      "arrival": [
+        576,
+        96
+      ],
+      "span": [
+        5440,
+        5504
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:039:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 40 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:041:t3:s0",
+      "gamemode": 0,
+      "room": 41,
+      "number": 1,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 43,
+      "tiles": [
+        [
+          39,
+          9
+        ],
+        [
+          39,
+          10
+        ],
+        [
+          39,
+          11
+        ]
+      ],
+      "arrival": [
+        1216,
+        320
+      ],
+      "span": [
+        5216,
+        5280
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:043:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 41 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "2 requires green orb, rest are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:041:t5:s0",
+      "gamemode": 0,
+      "room": 41,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 42,
+      "tiles": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "arrival": [
+        32,
+        208
+      ],
+      "span": [
+        5120,
+        5152
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:042:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 41 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind green door",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:041:t6:s0",
+      "gamemode": 0,
+      "room": 41,
+      "number": 3,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 39,
+      "tiles": [
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          26
+        ]
+      ],
+      "arrival": [
+        32,
+        800
+      ],
+      "span": [
+        5696,
+        5760
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:039:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 41 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "2 requires green orb, rest are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:042:t1:s0",
+      "gamemode": 0,
+      "room": 42,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 41,
+      "tiles": [
+        [
+          19,
+          6
+        ],
+        [
+          19,
+          7
+        ]
+      ],
+      "arrival": [
+        576,
+        208
+      ],
+      "span": [
+        5120,
+        5152
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:041:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 42 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "one way to exit 2, you CAN go back before though.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:042:t4:s0",
+      "gamemode": 0,
+      "room": 42,
+      "number": 2,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 39,
+      "tiles": [
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "arrival": [
+        288,
+        384
+      ],
+      "span": [
+        12992,
+        13184
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 42 \u00b7 Exit 2 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "not valid entrance, you can never come in this way without it instantly falling back down",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:043:t2:s0",
+      "gamemode": 0,
+      "room": 43,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 44,
+      "tiles": [
+        [
+          39,
+          5
+        ],
+        [
+          39,
+          6
+        ],
+        [
+          39,
+          7
+        ]
+      ],
+      "arrival": [
+        1216,
+        192
+      ],
+      "span": [
+        5088,
+        5152
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:044:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 43 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "-128",
+        "routes": "spawns behind boss, kills instantly if you are in door so y offset -128 spawns on upper platform instead. can beat boss and then the room and exits are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:043:t5:s0",
+      "gamemode": 0,
+      "room": 43,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 41,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        320
+      ],
+      "span": [
+        5216,
+        5280
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:041:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 43 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:044:t2:s0",
+      "gamemode": 0,
+      "room": 44,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 45,
+      "tiles": [
+        [
+          39,
+          5
+        ],
+        [
+          39,
+          6
+        ],
+        [
+          39,
+          7
+        ]
+      ],
+      "arrival": [
+        1216,
+        192
+      ],
+      "span": [
+        5088,
+        5152
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:045:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 44 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "-32",
+        "dy": "0",
+        "routes": "open, but requires x offset -32",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:044:t5:s0",
+      "gamemode": 0,
+      "room": 44,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 43,
+      "tiles": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "arrival": [
+        32,
+        192
+      ],
+      "span": [
+        5088,
+        5152
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:043:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 44 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:045:t3:s0",
+      "gamemode": 0,
+      "room": 45,
+      "number": 1,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 46,
+      "tiles": [
+        [
+          19,
+          48
+        ],
+        [
+          19,
+          49
+        ]
+      ],
+      "arrival": [
+        576,
+        1552
+      ],
+      "span": [
+        5568,
+        5600
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:046:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 45 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "3, 1, 4 are open, 2 requires either 4 time powerups OR having room 41 available",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:045:t5:s0",
+      "gamemode": 0,
+      "room": 45,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 61,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "arrival": [
+        32,
+        144
+      ],
+      "span": [
+        4128,
+        4224
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:061:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 45 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "3, 1, 4 are open, 2 requires either 4 time powerups OR having room 41 available to come back from the other rooms",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:045:t6:s0",
+      "gamemode": 0,
+      "room": 45,
+      "number": 3,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 44,
+      "tiles": [
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          34
+        ],
+        [
+          0,
+          35
+        ]
+      ],
+      "arrival": [
+        32,
+        1088
+      ],
+      "span": [
+        5088,
+        5152
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:044:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 45 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "3, 1, 4 are open, 2 requires either 4 time powerups OR having room 41 available",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:045:t7:s0",
+      "gamemode": 0,
+      "room": 45,
+      "number": 4,
+      "tag": 7,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 47,
+      "tiles": [
+        [
+          0,
+          63
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "arrival": [
+        32,
+        2032
+      ],
+      "span": [
+        6048,
+        6080
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:047:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 45 \u00b7 Exit 4 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "3, 1, 4 are open, 2 requires either 4 time powerups OR having room 41 available",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:046:t5:s0",
+      "gamemode": 0,
+      "room": 46,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 45,
+      "tiles": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "arrival": [
+        32,
+        208
+      ],
+      "span": [
+        5568,
+        5600
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:045:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 46 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:047:t1:s0",
+      "gamemode": 0,
+      "room": 47,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 45,
+      "tiles": [
+        [
+          39,
+          7
+        ],
+        [
+          39,
+          8
+        ]
+      ],
+      "arrival": [
+        1216,
+        240
+      ],
+      "span": [
+        6048,
+        6080
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:045:t7:s0"
+      ],
+      "label": "Bunny \u00b7 Room 47 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:047:t5:s0",
+      "gamemode": 0,
+      "room": 47,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 48,
+      "tiles": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "arrival": [
+        32,
+        176
+      ],
+      "span": [
+        5952,
+        6048
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:048:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 47 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:048:t1:s0",
+      "gamemode": 0,
+      "room": 48,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 47,
+      "tiles": [
+        [
+          19,
+          4
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          6
+        ],
+        [
+          19,
+          7
+        ]
+      ],
+      "arrival": [
+        576,
+        176
+      ],
+      "span": [
+        5952,
+        6048
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:047:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 48 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 2 requires yellow switch, 1, 5, 3 are open. going to exit 4 is a one way, and also requires having been in rooms 47, 48, 50, 52 (exit 1 or 3)\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:048:t2:s0",
+      "gamemode": 0,
+      "room": 48,
+      "number": 2,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 49,
+      "tiles": [
+        [
+          19,
+          37
+        ],
+        [
+          19,
+          38
+        ]
+      ],
+      "arrival": [
+        576,
+        1200
+      ],
+      "span": [
+        7008,
+        7040
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:049:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 48 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind yellow door",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:048:t3:s0",
+      "gamemode": 0,
+      "room": 48,
+      "number": 3,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 52,
+      "tiles": [
+        [
+          19,
+          60
+        ],
+        [
+          19,
+          61
+        ],
+        [
+          19,
+          62
+        ]
+      ],
+      "arrival": [
+        576,
+        1952
+      ],
+      "span": [
+        7744,
+        7808
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:052:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 48 \u00b7 Exit 3 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 2 requires yellow switch, 1, 5, 3 are open. going to exit 4 is a one way, and also requires having been in rooms 47, 48, 50, 52 (exit 1 or 3)",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:048:t3:s1",
+      "gamemode": 0,
+      "room": 48,
+      "number": 4,
+      "tag": 3,
+      "segment": 1,
+      "direction": "Right",
+      "destination": 52,
+      "tiles": [
+        [
+          19,
+          66
+        ],
+        [
+          19,
+          67
+        ],
+        [
+          19,
+          68
+        ]
+      ],
+      "arrival": [
+        576,
+        2144
+      ],
+      "span": [
+        7936,
+        8000
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:052:t5:s1"
+      ],
+      "label": "Bunny \u00b7 Room 48 \u00b7 Exit 4 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "cannot progress it is dead end coming from exit 4",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:048:t5:s0",
+      "gamemode": 0,
+      "room": 48,
+      "number": 5,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 50,
+      "tiles": [
+        [
+          0,
+          52
+        ],
+        [
+          0,
+          53
+        ]
+      ],
+      "arrival": [
+        32,
+        1680
+      ],
+      "span": [
+        7488,
+        7520
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:050:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 48 \u00b7 Exit 5 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 2 requires yellow switch, 1, 5, 3 are open. going to exit 4 is a one way, and also requires having been in rooms 47, 48, 50, 52 (exit 1 or 3)\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:049:t5:s0",
+      "gamemode": 0,
+      "room": 49,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 48,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "arrival": [
+        32,
+        304
+      ],
+      "span": [
+        7008,
+        7040
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:048:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 49 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:050:t1:s0",
+      "gamemode": 0,
+      "room": 50,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 48,
+      "tiles": [
+        [
+          39,
+          10
+        ],
+        [
+          39,
+          11
+        ]
+      ],
+      "arrival": [
+        1216,
+        336
+      ],
+      "span": [
+        7488,
+        7520
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:048:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 50 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires gears or wall jump to get to exit 2. 1 is open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:050:t5:s0",
+      "gamemode": 0,
+      "room": 50,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 51,
+      "tiles": [
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          26
+        ]
+      ],
+      "arrival": [
+        32,
+        800
+      ],
+      "span": [
+        7936,
+        8000
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:051:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 50 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "one way unless you have walljump or gears, both are open from this way though",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:051:t1:s0",
+      "gamemode": 0,
+      "room": 51,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 50,
+      "tiles": [
+        [
+          19,
+          11
+        ],
+        [
+          19,
+          12
+        ]
+      ],
+      "arrival": [
+        576,
+        368
+      ],
+      "span": [
+        7968,
+        8000
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:050:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 51 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:052:t2:s0",
+      "gamemode": 0,
+      "room": 52,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 53,
+      "tiles": [
+        [
+          39,
+          4
+        ],
+        [
+          39,
+          5
+        ],
+        [
+          39,
+          6
+        ]
+      ],
+      "arrival": [
+        1216,
+        160
+      ],
+      "span": [
+        7744,
+        7808
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:053:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 52 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "from exit 1 you can only ever get to exit 1 or 3, going to exit 3 is ONE WAY",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:052:t2:s1",
+      "gamemode": 0,
+      "room": 52,
+      "number": 2,
+      "tag": 2,
+      "segment": 1,
+      "direction": "Right",
+      "destination": 53,
+      "tiles": [
+        [
+          39,
+          10
+        ],
+        [
+          39,
+          11
+        ],
+        [
+          39,
+          12
+        ]
+      ],
+      "arrival": [
+        1216,
+        352
+      ],
+      "span": [
+        7936,
+        8000
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:053:t5:s1"
+      ],
+      "label": "Bunny \u00b7 Room 52 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can only go to 4 or 2 from 4 or 2, however requires 2 time powerups to go to other",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:052:t5:s0",
+      "gamemode": 0,
+      "room": 52,
+      "number": 3,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 48,
+      "tiles": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "arrival": [
+        32,
+        160
+      ],
+      "span": [
+        7744,
+        7808
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:048:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 52 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "dead end from this direction",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:052:t5:s1",
+      "gamemode": 0,
+      "room": 52,
+      "number": 4,
+      "tag": 5,
+      "segment": 1,
+      "direction": "Left",
+      "destination": 48,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "arrival": [
+        32,
+        352
+      ],
+      "span": [
+        7936,
+        8000
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:048:t3:s1"
+      ],
+      "label": "Bunny \u00b7 Room 52 \u00b7 Exit 4 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can only go to 4 or 2 from 4 or 2, however requires 2 time powerups to go to other\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:053:t5:s0",
+      "gamemode": 0,
+      "room": 53,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 52,
+      "tiles": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "arrival": [
+        32,
+        160
+      ],
+      "span": [
+        7744,
+        7808
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:052:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 53 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "3 requires having been in room 52 and also room 5\n\nentering from 1 is dead end, cannot proceed. entering from 2 you can go back to 2 and also to 1, and 3 if requirement is met",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:053:t5:s1",
+      "gamemode": 0,
+      "room": 53,
+      "number": 2,
+      "tag": 5,
+      "segment": 1,
+      "direction": "Left",
+      "destination": 52,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "arrival": [
+        32,
+        352
+      ],
+      "span": [
+        7936,
+        8000
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:052:t2:s1"
+      ],
+      "label": "Bunny \u00b7 Room 53 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "3 requires having been in room 52 and also room 5\n\nentering from 1 is dead end, cannot proceed. entering from 2 you can go back to 2 and also to 1, and 3 if requirement is met",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:053:t6:s0",
+      "gamemode": 0,
+      "room": 53,
+      "number": 3,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 54,
+      "tiles": [
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          36
+        ],
+        [
+          0,
+          37
+        ],
+        [
+          0,
+          38
+        ]
+      ],
+      "arrival": [
+        32,
+        1168
+      ],
+      "span": [
+        8736,
+        8832
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:054:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 53 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "entering from 3 requires purple switch to proceed or having been in room 52 and also room 5.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:054:t1:s0",
+      "gamemode": 0,
+      "room": 54,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 53,
+      "tiles": [
+        [
+          99,
+          7
+        ],
+        [
+          99,
+          8
+        ],
+        [
+          99,
+          9
+        ],
+        [
+          99,
+          10
+        ]
+      ],
+      "arrival": [
+        3136,
+        272
+      ],
+      "span": [
+        8736,
+        8832
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:053:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 54 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:054:t5:s0",
+      "gamemode": 0,
+      "room": 54,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 55,
+      "tiles": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "arrival": [
+        32,
+        192
+      ],
+      "span": [
+        8672,
+        8736
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:055:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 54 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:055:t1:s0",
+      "gamemode": 0,
+      "room": 55,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 54,
+      "tiles": [
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          6
+        ],
+        [
+          19,
+          7
+        ]
+      ],
+      "arrival": [
+        576,
+        192
+      ],
+      "span": [
+        8672,
+        8736
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:054:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 55 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:055:t3:s0",
+      "gamemode": 0,
+      "room": 55,
+      "number": 2,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 56,
+      "tiles": [
+        [
+          19,
+          37
+        ],
+        [
+          19,
+          38
+        ],
+        [
+          19,
+          39
+        ]
+      ],
+      "arrival": [
+        576,
+        1216
+      ],
+      "span": [
+        9696,
+        9760
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:056:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 55 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:055:t5:s0",
+      "gamemode": 0,
+      "room": 55,
+      "number": 3,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 80,
+      "tiles": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "arrival": [
+        32,
+        208
+      ],
+      "span": [
+        8704,
+        8736
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:080:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 55 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:056:t2:s0",
+      "gamemode": 0,
+      "room": 56,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 57,
+      "tiles": [
+        [
+          39,
+          10
+        ],
+        [
+          39,
+          11
+        ]
+      ],
+      "arrival": [
+        1216,
+        336
+      ],
+      "span": [
+        9728,
+        9760
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:057:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 56 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:056:t5:s0",
+      "gamemode": 0,
+      "room": 56,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 55,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        320
+      ],
+      "span": [
+        9696,
+        9760
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:055:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 56 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:057:t3:s0",
+      "gamemode": 0,
+      "room": 57,
+      "number": 1,
+      "tag": 3,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 59,
+      "tiles": [
+        [
+          19,
+          51
+        ],
+        [
+          19,
+          52
+        ],
+        [
+          19,
+          53
+        ]
+      ],
+      "arrival": [
+        576,
+        1664
+      ],
+      "span": [
+        11040,
+        11104
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:059:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 57 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all rooms are open, but getting to 2 from others requires gears\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:057:t5:s0",
+      "gamemode": 0,
+      "room": 57,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 56,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        336
+      ],
+      "span": [
+        9728,
+        9760
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:056:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 57 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all rooms are open, but getting to 2 from others requires gears",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:057:t6:s0",
+      "gamemode": 0,
+      "room": 57,
+      "number": 3,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 58,
+      "tiles": [
+        [
+          0,
+          48
+        ],
+        [
+          0,
+          49
+        ]
+      ],
+      "arrival": [
+        32,
+        1552
+      ],
+      "span": [
+        10944,
+        10976
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:058:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 57 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all rooms are open, but getting to 2 from others requires gears\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:058:t1:s0",
+      "gamemode": 0,
+      "room": 58,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 57,
+      "tiles": [
+        [
+          19,
+          6
+        ],
+        [
+          19,
+          7
+        ]
+      ],
+      "arrival": [
+        576,
+        208
+      ],
+      "span": [
+        10944,
+        10976
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:057:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 58 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:059:t2:s0",
+      "gamemode": 0,
+      "room": 59,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 60,
+      "tiles": [
+        [
+          19,
+          9
+        ],
+        [
+          19,
+          10
+        ]
+      ],
+      "arrival": [
+        576,
+        304
+      ],
+      "span": [
+        11040,
+        11072
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:060:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 59 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:059:t5:s0",
+      "gamemode": 0,
+      "room": 59,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 57,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        320
+      ],
+      "span": [
+        11040,
+        11104
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:057:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 59 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:060:t5:s0",
+      "gamemode": 0,
+      "room": 60,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 59,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "arrival": [
+        32,
+        304
+      ],
+      "span": [
+        11040,
+        11072
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:059:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 60 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:061:t1:s0",
+      "gamemode": 0,
+      "room": 61,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 45,
+      "tiles": [
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          6
+        ]
+      ],
+      "arrival": [
+        576,
+        144
+      ],
+      "span": [
+        4128,
+        4224
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:045:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 61 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires red switch to go to 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:061:t5:s0",
+      "gamemode": 0,
+      "room": 61,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 62,
+      "tiles": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "arrival": [
+        32,
+        288
+      ],
+      "span": [
+        4288,
+        4352
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:062:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 61 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind red door",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:062:t1:s0",
+      "gamemode": 0,
+      "room": 62,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 61,
+      "tiles": [
+        [
+          19,
+          36
+        ],
+        [
+          19,
+          37
+        ],
+        [
+          19,
+          38
+        ]
+      ],
+      "arrival": [
+        576,
+        1184
+      ],
+      "span": [
+        4288,
+        4352
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:061:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 62 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:062:t2:s0",
+      "gamemode": 0,
+      "room": 62,
+      "number": 2,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 63,
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "arrival": [
+        576,
+        336
+      ],
+      "span": [
+        3456,
+        3488
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:063:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 62 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:062:arrival:0:071:t4:s0",
+      "gamemode": 0,
+      "room": 62,
+      "number": 1,
+      "tag": null,
+      "segment": null,
+      "direction": "Up",
+      "destination": null,
+      "tiles": [],
+      "arrival": [
+        192,
+        32
+      ],
+      "shared_slot": false,
+      "arrival_only": true,
+      "source": "0:071:t4:s0",
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 62 \u00b7 Arrival 1 \u00b7 Up (no return door)",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open, but cant return obv",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:063:t2:s0",
+      "gamemode": 0,
+      "room": 63,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 64,
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "arrival": [
+        576,
+        336
+      ],
+      "span": [
+        3456,
+        3488
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:064:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 63 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:063:t5:s0",
+      "gamemode": 0,
+      "room": 63,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 62,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        336
+      ],
+      "span": [
+        3456,
+        3488
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:062:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 63 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:064:t5:s0",
+      "gamemode": 0,
+      "room": 64,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 65,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        336
+      ],
+      "span": [
+        2560,
+        2592
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:065:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 64 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:064:t6:s0",
+      "gamemode": 0,
+      "room": 64,
+      "number": 2,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 63,
+      "tiles": [
+        [
+          0,
+          38
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "arrival": [
+        32,
+        1232
+      ],
+      "span": [
+        3456,
+        3488
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:063:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 64 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:065:t2:s0",
+      "gamemode": 0,
+      "room": 65,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 64,
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "arrival": [
+        576,
+        336
+      ],
+      "span": [
+        2560,
+        2592
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:064:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 65 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:065:t5:s0",
+      "gamemode": 0,
+      "room": 65,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 66,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        336
+      ],
+      "span": [
+        2560,
+        2592
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:066:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 65 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:066:t1:s0",
+      "gamemode": 0,
+      "room": 66,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 67,
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "arrival": [
+        576,
+        336
+      ],
+      "span": [
+        1664,
+        1696
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:067:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 66 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:066:t2:s0",
+      "gamemode": 0,
+      "room": 66,
+      "number": 2,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 65,
+      "tiles": [
+        [
+          19,
+          38
+        ],
+        [
+          19,
+          39
+        ]
+      ],
+      "arrival": [
+        576,
+        1232
+      ],
+      "span": [
+        2560,
+        2592
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:065:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 66 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:066:t4:s0",
+      "gamemode": 0,
+      "room": 66,
+      "number": 3,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 71,
+      "tiles": [
+        [
+          12,
+          41
+        ],
+        [
+          13,
+          41
+        ]
+      ],
+      "arrival": [
+        400,
+        1280
+      ],
+      "span": [
+        16384,
+        16416
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:071:t8:s0"
+      ],
+      "label": "Bunny \u00b7 Room 66 \u00b7 Exit 3 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "-32",
+        "dy": "0",
+        "routes": "exit 3 needs offset -32 to make easier to spawn here.\n\nopen",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:067:t2:s0",
+      "gamemode": 0,
+      "room": 67,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 68,
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "arrival": [
+        576,
+        336
+      ],
+      "span": [
+        1664,
+        1696
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:068:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 67 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:067:t5:s0",
+      "gamemode": 0,
+      "room": 67,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 66,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        336
+      ],
+      "span": [
+        1664,
+        1696
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:066:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 67 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:068:t5:s0",
+      "gamemode": 0,
+      "room": 68,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 69,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        336
+      ],
+      "span": [
+        768,
+        800
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:069:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 68 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:068:t6:s0",
+      "gamemode": 0,
+      "room": 68,
+      "number": 2,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 67,
+      "tiles": [
+        [
+          0,
+          38
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "arrival": [
+        32,
+        1232
+      ],
+      "span": [
+        1664,
+        1696
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:067:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 68 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:069:t2:s0",
+      "gamemode": 0,
+      "room": 69,
+      "number": 1,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 68,
+      "tiles": [
+        [
+          59,
+          10
+        ],
+        [
+          59,
+          11
+        ]
+      ],
+      "arrival": [
+        1856,
+        336
+      ],
+      "span": [
+        768,
+        800
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:068:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 69 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:069:t5:s0",
+      "gamemode": 0,
+      "room": 69,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 70,
+      "tiles": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        336
+      ],
+      "span": [
+        768,
+        800
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:070:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 69 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "64",
+        "dy": "48",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:070:t1:s0",
+      "gamemode": 0,
+      "room": 70,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 69,
+      "tiles": [
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "arrival": [
+        576,
+        336
+      ],
+      "span": [
+        768,
+        800
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:069:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 70 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:071:t4:s0",
+      "gamemode": 0,
+      "room": 71,
+      "number": 1,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 62,
+      "tiles": [
+        [
+          6,
+          13
+        ]
+      ],
+      "arrival": [
+        192,
+        384
+      ],
+      "span": [
+        16192,
+        16192
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 71 \u00b7 Exit 1 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires wall jump to get to exit 2\n1 is open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:071:t8:s0",
+      "gamemode": 0,
+      "room": 71,
+      "number": 2,
+      "tag": 8,
+      "segment": 0,
+      "direction": "Up",
+      "destination": 66,
+      "tiles": [
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "arrival": [
+        400,
+        32
+      ],
+      "span": [
+        16384,
+        16416
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:066:t4:s0"
+      ],
+      "label": "Bunny \u00b7 Room 71 \u00b7 Exit 2 \u00b7 Up",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires wall jump to get to exit 2\n1 is open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:072:t1:s0",
+      "gamemode": 0,
+      "room": 72,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 11,
+      "tiles": [
+        [
+          39,
+          10
+        ],
+        [
+          39,
+          11
+        ]
+      ],
+      "arrival": [
+        1216,
+        336
+      ],
+      "span": [
+        8832,
+        8864
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:011:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 72 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "exit 2 requires purple switch, but does not require purple switch to stay, so another purple switch room can be placed afterwards",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:072:t5:s0",
+      "gamemode": 0,
+      "room": 72,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 73,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "arrival": [
+        32,
+        128
+      ],
+      "span": [
+        8608,
+        8672
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:073:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 72 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind door unless we have been in this room from the other side with purple switch already.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:073:t1:s0",
+      "gamemode": 0,
+      "room": 73,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 72,
+      "tiles": [
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          19,
+          5
+        ]
+      ],
+      "arrival": [
+        576,
+        128
+      ],
+      "span": [
+        8608,
+        8672
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:072:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 73 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:073:t2:s0",
+      "gamemode": 0,
+      "room": 73,
+      "number": 2,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 74,
+      "tiles": [
+        [
+          19,
+          37
+        ],
+        [
+          19,
+          38
+        ],
+        [
+          19,
+          39
+        ]
+      ],
+      "arrival": [
+        576,
+        1216
+      ],
+      "span": [
+        9696,
+        9760
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:074:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 73 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:074:t1:s0",
+      "gamemode": 0,
+      "room": 74,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 75,
+      "tiles": [
+        [
+          39,
+          3
+        ],
+        [
+          39,
+          4
+        ],
+        [
+          39,
+          5
+        ]
+      ],
+      "arrival": [
+        1216,
+        128
+      ],
+      "span": [
+        9504,
+        9568
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:075:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 74 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind yellow door",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:074:t5:s0",
+      "gamemode": 0,
+      "room": 74,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 73,
+      "tiles": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "arrival": [
+        32,
+        320
+      ],
+      "span": [
+        9696,
+        9760
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:073:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 74 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires yellow orb to proceed",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:075:t1:s0",
+      "gamemode": 0,
+      "room": 75,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 76,
+      "tiles": [
+        [
+          19,
+          21
+        ],
+        [
+          19,
+          22
+        ],
+        [
+          19,
+          23
+        ]
+      ],
+      "arrival": [
+        576,
+        704
+      ],
+      "span": [
+        10080,
+        10144
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:076:t5:s1"
+      ],
+      "label": "Bunny \u00b7 Room 75 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "-112",
+        "routes": "dead end, nothing to do unless we make offset -112 y, which puts in same spot but whole area is accessible. probably worth",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:075:t5:s0",
+      "gamemode": 0,
+      "room": 75,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 74,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "arrival": [
+        32,
+        128
+      ],
+      "span": [
+        9504,
+        9568
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:074:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 75 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:075:t6:s0",
+      "gamemode": 0,
+      "room": 75,
+      "number": 3,
+      "tag": 6,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 77,
+      "tiles": [
+        [
+          0,
+          36
+        ],
+        [
+          0,
+          37
+        ],
+        [
+          0,
+          38
+        ]
+      ],
+      "arrival": [
+        32,
+        1184
+      ],
+      "span": [
+        10560,
+        10624
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:077:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 75 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open\n",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:075:arrival:0:076:t5:s0",
+      "gamemode": 0,
+      "room": 75,
+      "number": 1,
+      "tag": null,
+      "segment": null,
+      "direction": "Right",
+      "destination": null,
+      "tiles": [],
+      "arrival": [
+        576,
+        544
+      ],
+      "shared_slot": false,
+      "arrival_only": true,
+      "source": "0:076:t5:s0",
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 75 \u00b7 Arrival 1 \u00b7 Right (no return door)",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all are open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:076:t5:s0",
+      "gamemode": 0,
+      "room": 76,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 75,
+      "tiles": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "arrival": [
+        32,
+        96
+      ],
+      "span": [
+        9920,
+        9984
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 76 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:076:t5:s1",
+      "gamemode": 0,
+      "room": 76,
+      "number": 2,
+      "tag": 5,
+      "segment": 1,
+      "direction": "Left",
+      "destination": 75,
+      "tiles": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "arrival": [
+        32,
+        256
+      ],
+      "span": [
+        10080,
+        10144
+      ],
+      "shared_slot": true,
+      "arrival_only": false,
+      "counterparts": [
+        "0:075:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 76 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "all open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:077:t1:s0",
+      "gamemode": 0,
+      "room": 77,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 75,
+      "tiles": [
+        [
+          39,
+          8
+        ],
+        [
+          39,
+          9
+        ],
+        [
+          39,
+          10
+        ]
+      ],
+      "arrival": [
+        1216,
+        288
+      ],
+      "span": [
+        10560,
+        10624
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:075:t6:s0"
+      ],
+      "label": "Bunny \u00b7 Room 77 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "Exit 1 to Exit 2 requires one time powerup and the purple switch.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:077:t5:s0",
+      "gamemode": 0,
+      "room": 77,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 78,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "arrival": [
+        32,
+        128
+      ],
+      "span": [
+        10400,
+        10464
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:078:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 77 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "Return through Exit 2 to recover the installed purple orb. A closed wall blocks this approach.",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:078:t1:s0",
+      "gamemode": 0,
+      "room": 78,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 77,
+      "tiles": [
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          19,
+          5
+        ]
+      ],
+      "arrival": [
+        576,
+        128
+      ],
+      "span": [
+        10400,
+        10464
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:077:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 78 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires wall jump to get to 3 or back to 1\n\nexit 2 requires having been in room 5 and room 52 exit 1",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:078:t2:s0",
+      "gamemode": 0,
+      "room": 78,
+      "number": 2,
+      "tag": 2,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 79,
+      "tiles": [
+        [
+          19,
+          39
+        ],
+        [
+          19,
+          40
+        ]
+      ],
+      "arrival": [
+        576,
+        1264
+      ],
+      "span": [
+        11552,
+        11584
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:079:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 78 \u00b7 Exit 2 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "stuck behind red door",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:078:t5:s0",
+      "gamemode": 0,
+      "room": 78,
+      "number": 3,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 83,
+      "tiles": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "arrival": [
+        32,
+        96
+      ],
+      "span": [
+        10368,
+        10432
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:083:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 78 \u00b7 Exit 3 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires wall jump to get to 3 or back to 1\n\nexit 2 requires having been in room 5 and room 52 exit 1",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:079:t1:s0",
+      "gamemode": 0,
+      "room": 79,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 82,
+      "tiles": [
+        [
+          59,
+          11
+        ],
+        [
+          59,
+          12
+        ]
+      ],
+      "arrival": [
+        1856,
+        368
+      ],
+      "span": [
+        11552,
+        11584
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 79 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "-32",
+        "dy": "0",
+        "routes": "requires offset x -32, chelsea final fight, but not end game trigger.\n\neven after killing chelsea the door to exit 2 does not open, so we might want to modify the game code to open both doors at 2 and 1 once chelsea is dead to make it open post kill",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:079:t5:s0",
+      "gamemode": 0,
+      "room": 79,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 78,
+      "tiles": [
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "arrival": [
+        32,
+        368
+      ],
+      "span": [
+        11552,
+        11584
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:078:t2:s0"
+      ],
+      "label": "Bunny \u00b7 Room 79 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "can go back, and also once killing chelsea can go to exit 1, but cannot return to exit 2, should implement same fix as exit 1 comment",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:080:t1:s0",
+      "gamemode": 0,
+      "room": 80,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 55,
+      "tiles": [
+        [
+          39,
+          6
+        ],
+        [
+          39,
+          7
+        ]
+      ],
+      "arrival": [
+        1216,
+        208
+      ],
+      "span": [
+        8704,
+        8736
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:055:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 80 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:080:t8:s0",
+      "gamemode": 0,
+      "room": 80,
+      "number": 2,
+      "tag": 8,
+      "segment": 0,
+      "direction": "Up",
+      "destination": 81,
+      "tiles": [
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "arrival": [
+        336,
+        32
+      ],
+      "span": [
+        12448,
+        12544
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:081:t4:s0"
+      ],
+      "label": "Bunny \u00b7 Room 80 \u00b7 Exit 2 \u00b7 Up",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:081:t4:s0",
+      "gamemode": 0,
+      "room": 81,
+      "number": 1,
+      "tag": 4,
+      "segment": 0,
+      "direction": "Down",
+      "destination": 80,
+      "tiles": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "arrival": [
+        336,
+        384
+      ],
+      "span": [
+        12448,
+        12544
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:080:t8:s0"
+      ],
+      "label": "Bunny \u00b7 Room 81 \u00b7 Exit 1 \u00b7 Down",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires walljump or running + gears to get to exit 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:081:t5:s0",
+      "gamemode": 0,
+      "room": 81,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 11,
+      "tiles": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "arrival": [
+        32,
+        112
+      ],
+      "span": [
+        8160,
+        8192
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:011:t3:s0"
+      ],
+      "label": "Bunny \u00b7 Room 81 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open, but to get back requires walljump or running + gears to get to exit 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:082:arrival:0:079:t1:s0",
+      "gamemode": 0,
+      "room": 82,
+      "number": 1,
+      "tag": null,
+      "segment": null,
+      "direction": "Left",
+      "destination": null,
+      "tiles": [],
+      "arrival": [
+        32,
+        384
+      ],
+      "shared_slot": false,
+      "arrival_only": true,
+      "source": "0:079:t1:s0",
+      "counterparts": [],
+      "label": "Bunny \u00b7 Room 82 \u00b7 Arrival 1 \u00b7 Left (no return door)",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "this is the end of the game trigger no boss fight or return ability",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:083:t1:s0",
+      "gamemode": 0,
+      "room": 83,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 78,
+      "tiles": [
+        [
+          39,
+          2
+        ],
+        [
+          39,
+          3
+        ],
+        [
+          39,
+          4
+        ]
+      ],
+      "arrival": [
+        1216,
+        96
+      ],
+      "span": [
+        10368,
+        10432
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:078:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 83 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:083:t5:s0",
+      "gamemode": 0,
+      "room": 83,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 84,
+      "tiles": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "arrival": [
+        32,
+        112
+      ],
+      "span": [
+        10368,
+        10464
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:084:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 83 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:084:t1:s0",
+      "gamemode": 0,
+      "room": 84,
+      "number": 1,
+      "tag": 1,
+      "segment": 0,
+      "direction": "Right",
+      "destination": 83,
+      "tiles": [
+        [
+          19,
+          44
+        ],
+        [
+          19,
+          45
+        ],
+        [
+          19,
+          46
+        ],
+        [
+          19,
+          47
+        ]
+      ],
+      "arrival": [
+        576,
+        1456
+      ],
+      "span": [
+        10368,
+        10464
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:083:t5:s0"
+      ],
+      "label": "Bunny \u00b7 Room 84 \u00b7 Exit 1 \u00b7 Right",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires wall jump to get to exit 2",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:084:t5:s0",
+      "gamemode": 0,
+      "room": 84,
+      "number": 2,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 36,
+      "tiles": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "arrival": [
+        32,
+        112
+      ],
+      "span": [
+        9024,
+        9120
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:036:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 84 \u00b7 Exit 2 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "requires wall jump to get to exit 2, 1 is open",
+        "notes": ""
+      }
+    },
+    {
+      "key": "0:085:t5:s0",
+      "gamemode": 0,
+      "room": 85,
+      "number": 1,
+      "tag": 5,
+      "segment": 0,
+      "direction": "Left",
+      "destination": 23,
+      "tiles": [
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          26
+        ]
+      ],
+      "arrival": [
+        32,
+        816
+      ],
+      "span": [
+        6176,
+        6208
+      ],
+      "shared_slot": false,
+      "arrival_only": false,
+      "counterparts": [
+        "0:023:t1:s0"
+      ],
+      "label": "Bunny \u00b7 Room 85 \u00b7 Exit 1 \u00b7 Left",
+      "notes": {
+        "status": "Untested",
+        "requirements": "",
+        "dx": "0",
+        "dy": "0",
+        "routes": "open",
+        "notes": ""
+      }
+    }
+  ]
+}
