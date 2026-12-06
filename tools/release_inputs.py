@@ -29,6 +29,7 @@ def build_world():
     with TemporaryDirectory(dir=root) as tmp:
         archive = Path(tmp) / 'bunny_must_die.apworld'
         with ZipFile(archive, 'w', ZIP_DEFLATED) as package:
+            package.write(ROOT / 'LICENSE', 'bunny_must_die/LICENSE')
             for path in sorted((root / 'bunny_must_die').rglob('*')):
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc':
                     package.write(path, path.relative_to(root))

@@ -29,6 +29,7 @@ def main():
     with tempfile.TemporaryDirectory() as temp:
         root=Path(temp)/f'Bunny Must Randomize v{version}';app=root/'App';app.mkdir(parents=True)
         shutil.copy2(args.exe,root/f'Bunny Must Randomize v{version}.exe');shutil.copy2(source/'README.txt' if (source/'README.txt').is_file() else source.parent/'README.txt',root/'README.txt')
+        shutil.copy2(source.parent/'LICENSE',root/'LICENSE')
         for path in source.glob('*.py'):shutil.copy2(path,app/path.name)
         shutil.copy2(source/'start_launcher.pyw',app/'start_launcher.pyw')
         for name in ('assets','bmd_logic','tests'):
@@ -38,6 +39,7 @@ def main():
         shutil.copytree(world,root/'APWorld',ignore=shutil.ignore_patterns('__pycache__'))
         assert (root/'APWorld'/'SETUP.txt').is_file()
         with ZipFile(root/'APWorld'/'bunny_must_die.apworld') as bundled_world:
+            assert bundled_world.read('bunny_must_die/LICENSE') == (root/'LICENSE').read_bytes()
             assert bundled_world.read('bunny_must_die/docs/setup_en.md') == (root/'APWorld'/'SETUP.txt').read_bytes()
         docs=app/'Docs';docs.mkdir()
         for name in ('CHANGELOG.txt','VALIDATION.txt'):

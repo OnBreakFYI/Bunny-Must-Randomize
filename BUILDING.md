@@ -10,6 +10,8 @@
 | [App/tests](App/tests) | Regression tests |
 | [Release files](release-sha256.txt) | SHA-256 checksums of the original Windows ZIP, launcher and packaged APWorld |
 
+The [v1.0 source snapshot](https://github.com/OnBreakFYI/Bunny-Must-Randomize/tree/6a56bb4737491ff38e6e8529eea073e6237de3cd) contains the launcher and APWorld sources corresponding to the published Windows ZIP. The root LICENSE covers the project’s original code. New packages include a copy of that license with the launcher and inside the APWorld.
+
 The v1.0 release uses Python with Tk, websockets 13.1 and certifi 2026.7.22. The Windows ZIP includes the private Python runtime and its dependency notices. The original game executable comes from the player's installation. Room template files used by this release are listed by checksum in [tools/map-sha256.txt](tools/map-sha256.txt).
 
 ## Work from source
