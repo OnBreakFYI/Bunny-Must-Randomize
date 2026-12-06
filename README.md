@@ -39,6 +39,8 @@ For Windows packaging, provide the matching private Python runtime and launcher 
 
 ## Development and support
 
-OnBreakFYI designed the randomizer, documented the room, exit and pickup requirements, and spent hundreds of hours playtesting it. ChatGPT/Codex was used extensively for implementation and debugging. OnBreakFYI maintains the project. For a bug report, include the release version, seed, campaign, options and the room or entrance where the behavior occurred. [Report an issue](https://github.com/OnBreakFYI/Bunny-Must-Randomize/issues)
+Simon designed the randomizer, documented the room, exit and pickup requirements, and spent hundreds of hours playtesting it. ChatGPT/Codex was used extensively for implementation and debugging. Simon maintains the project.
+
+For help or to report a bug, post in the Archipelago support channel or join the [Bunny Must Randomize project Discord](https://discord.gg/qRbbNwkABf). For bug reports, include the release version, seed, campaign, options and the room or entrance where the behavior occurred.
 
 The [MIT license](LICENSE) covers the project's original code. The game and game-derived assets belong to their respective owners. Python, Tcl/Tk, websockets, certifi and Archipelago retain their own licenses. [Python](https://www.python.org/) · [Tcl/Tk](https://www.tcl-lang.org/) · [websockets](https://github.com/python-websockets/websockets) · [certifi](https://github.com/certifi/python-certifi) · [Archipelago](https://github.com/ArchipelagoMW/Archipelago)
