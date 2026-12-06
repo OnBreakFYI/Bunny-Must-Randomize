@@ -1,41 +1,38 @@
 # Bunny Must Randomize
 
-A Windows randomizer for *Bunny Must Die! Chelsea and the 7 Devils*. Play Bunny or Chelsea with shuffled items, entrances and weapons, race through Boss Rush, or join an Archipelago multiworld.
+Play *Bunny Must Die! Chelsea and the 7 Devils* with shuffled items and entrances, take on Boss Rush, or join an Archipelago multiworld as Bunny, Chelsea, or both.
 
-[Project site and Windows download](https://bunny.onbreak.fyi/) · [Player guide](README.txt) · [Archipelago setup](APWorld/SETUP.txt)
+## Start here
 
-## Play
+Download the [Windows release](https://bunny.onbreak.fyi/), extract the entire ZIP, and open **Bunny Must Randomize v1.0.exe**. Select your installed copy of the supported Steam release and click **Validate Folder**. Requires 64-bit Windows 10 or 11.
 
-Extract the complete Windows ZIP, launch **Bunny Must Randomize v1.0.exe**, and select your installed copy of the supported Steam release. The launcher checks the game executable, builds a separate runtime copy, and patches that copy. During play it reads and writes the running copy's memory for entrance routing, item delivery, boss tracking and related features. Archipelago mode also connects to the multiworld server you select.
+The launcher makes a separate copy of the game. During play it reads and writes that copy’s memory to route entrances, track bosses, and deliver items.
 
-- **Local Randomizer** offers independent item, map and weapon settings. Full Completion builds around progression and bosses. Truly Random allows a shorter route to the ending. Map Tracker shows discovered doors and can suggest what to do next.
-- **Boss Rush** sends you from a reward room to native boss arenas. Pick two rewards on Easy or one on Hard. A hitless boss earns another pick.
-- **Archipelago** supports Bunny, Chelsea or both with item checks on the original map. Use Create YAML for your slot settings and install the bundled APWorld to generate a multiworld.
+## Local Randomizer
 
-## Inspect the release
+On **Randomizer**, choose a seed, item, map and weapon settings, and a difficulty. Click **Launch Local Randomizer**. For shuffled maps, **Full Completion** builds around boss and item progression. **Truly Random** can put the ending just a few rooms from spawn. Open **Map Tracker** to see doors you’ve used, click a room to find a route back, or use **What’s Next?** for a progression hint.
 
-| Path | Contents |
-| --- | --- |
-| [App](App) | Launcher, local generator, traversal rules, Map Tracker, Boss Rush, Archipelago client and native patch payloads |
-| [App/Build](App/Build) | C and assembly sources, payload builders, Windows bootstrap and packaging script |
-| [APWorld/bunny_must_die](APWorld/bunny_must_die) | Editable Python and metadata from the released APWorld |
-| [App/tests](App/tests) | Regression tests |
-| [Release files](release-sha256.txt) | SHA-256 checksums of the original Windows ZIP, launcher and packaged APWorld |
+## Boss Rush
 
-The v1.0 release uses Python with Tk, websockets 13.1 and certifi 2026.7.22. The Windows ZIP includes the private Python runtime and its dependency notices. The original game executable comes from the player's installation. Room template files used by this release are listed by checksum in [tools/map-sha256.txt](tools/map-sha256.txt).
+Open the **Boss Rush** tab, choose a seed and difficulty, and click **Start / Resume**. Pick Bunny or Chelsea in-game. Choose rewards in the starting room, then walk through the right door to fight. Defeat the boss to refresh the rewards. A hitless victory earns one extra pick next round.
 
-## Work from source
+- **Easy** gives two picks per round and a save point in the starting room. Bunny starts with Gears to the Past and Chelsea starts with Ladder.
+- **Hard** gives one pick per round and removes the starting-room save point.
 
-Run these commands from the repository root using Python 3. The first command copies and verifies the release's room templates from a downloaded v1.0 ZIP into your checkout. The second builds the installable APWorld directly from its browsable source.
+You can shuffle the boss order on either difficulty. During a run, **Queue New Game** applies the selected settings the next time you cross a doorway or select a save file from the game menu.
 
-```text
-python tools/release_inputs.py maps path/to/Bunny_Must_Randomize_v1.0.zip
-python tools/release_inputs.py apworld
-cd App
-python -m unittest discover -s tests
-```
+## Archipelago
 
-For Windows packaging, provide the matching private Python runtime and launcher executable to [package_windows.py](App/Build/package_windows.py). The originals are in the v1.0 download. The launcher source is [launcher.c](App/Build/launcher.c). The prebuilt native payloads are included in App, with their C/assembly sources and regeneration scripts in App/Build.
+Use **Create YAML** to choose a slot name and export your settings. Install the bundled APWorld to generate a multiworld, then use the **Archipelago** tab to connect with your server address and slot name. Archipelago uses the original map. [Setup guide](APWorld/SETUP.txt)
+
+## Debugging
+
+With the **launcher** focused, type `debug` anywhere to reveal two hidden tabs. No Enter key is needed.
+
+- **Debug / Grants** lets you grant items, equip Bunny weapons, test an incoming DeathLink, and inspect session and boss state.
+- **Entrance Test** lets you try doorway pairs, adjust landing offsets, and record traversal notes.
+
+The **Archipelago** tab has a separate **Enable Cheats** checkbox for its admin weapon options.
 
 ## Development and support
 
@@ -43,4 +40,4 @@ Simon designed the randomizer, documented the room, exit and pickup requirements
 
 For help or to report a bug, post in the Archipelago support channel or join the [Bunny Must Randomize project Discord](https://discord.gg/qRbbNwkABf). For bug reports, include the release version, seed, campaign, options and the room or entrance where the behavior occurred.
 
-The [MIT license](LICENSE) covers the project's original code. The game and game-derived assets belong to their respective owners. Python, Tcl/Tk, websockets, certifi and Archipelago retain their own licenses. [Python](https://www.python.org/) · [Tcl/Tk](https://www.tcl-lang.org/) · [websockets](https://github.com/python-websockets/websockets) · [certifi](https://github.com/certifi/python-certifi) · [Archipelago](https://github.com/ArchipelagoMW/Archipelago)
+[Browse the source and build instructions](BUILDING.md). The [MIT license](LICENSE) covers the project's original code. The game and game-derived assets belong to their respective owners. Python, Tcl/Tk, websockets, certifi and Archipelago retain their own licenses. [Python](https://www.python.org/) · [Tcl/Tk](https://www.tcl-lang.org/) · [websockets](https://github.com/python-websockets/websockets) · [certifi](https://github.com/certifi/python-certifi) · [Archipelago](https://github.com/ArchipelagoMW/Archipelago)
