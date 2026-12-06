@@ -300,9 +300,12 @@ class BossRushMixin:
                 record=dict(lost=0,won=0)
             if settings['difficulty']=='Easy':record['lost']=0
             journal=folder/'attempt.json'
+            game=self.game_path()
+            from game_map_assets import prepare_room_files
+            prepare_room_files(game,self.core.MAP_TEMPLATE_DIR)
             plan=make_schedule(self.core,settings['seed'],settings['difficulty']=='Easy',settings['shuffle'])
             runtime=self.rush_root/'Runtime'
-            exe=prepare(self.core,self.game_path(),runtime,plan,attempt,record['lost'],record.get('profiles'))
+            exe=prepare(self.core,game,runtime,plan,attempt,record['lost'],record.get('profiles'))
             shared=self.core.RUNTIME_DIR
             shared.mkdir(parents=True,exist_ok=True)
             migrate_shared_file(shared,runtime/PREVIOUS_MODE_FILES['Boss Rush'],runtime/SAVE,folder/SAVE)

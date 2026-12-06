@@ -1,6 +1,5 @@
 """Prepare v1.0 build inputs from the published archive or this checkout."""
 import argparse
-import hashlib
 import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -9,19 +8,11 @@ from zipfile import ZIP_DEFLATED, ZipFile
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def prepare_maps(archive):
-    target = ROOT / 'App/assets/maps'
-    lines = (ROOT / 'tools/map-sha256.txt').read_text().splitlines()
-    with ZipFile(archive) as package, TemporaryDirectory(dir=target.parent) as tmp:
-        for line in lines:
-            digest, name = line.split('  ')
-            data = package.read('Bunny Must Randomize v1.0/App/assets/maps/' + name)
-            if hashlib.sha256(data).hexdigest() != digest:
-                raise ValueError(f'Unexpected v1.0 room data for {name}')
-            (Path(tmp) / name).write_bytes(data)
-        target.mkdir(exist_ok=True)
-        for room in Path(tmp).iterdir():
-            os.replace(room, target / room.name)
+def prepare_maps(game_folder):
+    import sys
+    sys.path.insert(0, str(ROOT / 'App'))
+    from game_map_assets import ROOM_CACHE, prepare_room_files
+    prepare_room_files(game_folder, ROOM_CACHE)
 
 
 def build_world():
@@ -39,10 +30,10 @@ def build_world():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
-    commands.add_parser('maps').add_argument('archive', type=Path)
+    commands.add_parser('maps').add_argument('game_folder', type=Path)
     commands.add_parser('apworld')
     args = parser.parse_args()
     if args.command == 'maps':
-        prepare_maps(args.archive)
+        prepare_maps(args.game_folder)
     else:
         build_world()

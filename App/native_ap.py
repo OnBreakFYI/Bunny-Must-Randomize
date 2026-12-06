@@ -80,12 +80,12 @@ def collection_words(rows, collected):
 
 def room_map_words():
     """Real room cells from bundled vanilla headers, not exploration state."""
-    from game_map_assets import crypt_room
+    from game_map_assets import ROOM_CACHE, crypt_room
     words=[0]*56
     for gm,count in ((0,86),(1,87)):
         for room in range(count):
             number=room+gm*88
-            path=Path(__file__).resolve().parent/'assets'/'maps'/f'map{number:03d}.dat'
+            path=ROOM_CACHE/f'map{number:03d}.dat'
             header=struct.unpack('<16i',crypt_room(path.read_bytes()[:64],number))
             x,y,w,h=header[8:12]
             if not (0<=x<32 and 0<=y<28 and 0<w<=32-x and 0<h<=28-y):

@@ -1,7 +1,7 @@
 """Build the clean portable ZIP from a compiled launcher and prepared runtime.
 
-python native_source/package_windows.py --exe "Bunny Must Randomize v1.0.exe" \
-    --python-runtime private-runtime-folder --output Bunny_Must_Randomize_v1.0.zip
+python native_source/package_windows.py --exe "Bunny Must Randomize v1.0.1.exe" \
+    --python-runtime private-runtime-folder --output Bunny_Must_Randomize_v1.0.1.zip
 """
 import argparse
 import ast
@@ -33,10 +33,12 @@ def main():
         for path in source.glob('*.py'):shutil.copy2(path,app/path.name)
         shutil.copy2(source/'start_launcher.pyw',app/'start_launcher.pyw')
         for name in ('assets','bmd_logic','tests'):
-            shutil.copytree(source/name,app/name,ignore=shutil.ignore_patterns('__pycache__'))
+            shutil.copytree(source/name,app/name,ignore=shutil.ignore_patterns('__pycache__','maps','RoomCache','*.dat'))
         shutil.copytree(args.python_runtime,app/'Python',ignore=shutil.ignore_patterns('__pycache__','demos','test','tests','*.lib','.python*.dll.*'))
         world=source/'APWorld' if (source/'APWorld').is_dir() else source.parent/'APWorld'
-        shutil.copytree(world,root/'APWorld',ignore=shutil.ignore_patterns('__pycache__'))
+        (root/'APWorld').mkdir()
+        for name in ('SETUP.txt','bunny_must_die.apworld'):
+            shutil.copy2(world/name,root/'APWorld'/name)
         assert (root/'APWorld'/'SETUP.txt').is_file()
         with ZipFile(root/'APWorld'/'bunny_must_die.apworld') as bundled_world:
             assert bundled_world.read('bunny_must_die/LICENSE') == (root/'LICENSE').read_bytes()
@@ -49,7 +51,8 @@ def main():
         for name in ('launcher.c','package_windows.py','hooks.S','build.py','entrances.S','build_entrances.py','boss_rush.c','boss_rush.S','build_rush.py','verify_rush.py','rush_probe.c'):
             shutil.copy2(Path(__file__).parent/name,build/name)
         files=sorted(p for p in root.rglob('*') if p.is_file())
-        assert len(list((app/'assets'/'maps').glob('*.dat')))==174
+        assert not list((app/'assets').rglob('*.dat'))
+        assert len((app/'assets'/'map-sha256.txt').read_text().splitlines())==174
         assert not (app/'ap_offline.py').exists()
         assert not (app/'location_map.py').exists() and not (app/'location_map_model.py').exists()
         assert (app/'ap_hints.py').is_file()

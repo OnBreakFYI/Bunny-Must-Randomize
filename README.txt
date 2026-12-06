@@ -4,7 +4,7 @@ Play Bunny Must Die! Chelsea and the 7 Devils with shuffled items and entrances,
 
 START HERE
 
-Download the Windows release from https://bunny.onbreak.fyi/, extract the entire ZIP, and open Bunny Must Randomize v1.0.exe. Select your installed copy of the supported Steam release and click Validate Folder. Requires 64-bit Windows 10 or 11.
+Download the Windows release from https://bunny.onbreak.fyi/, extract the entire ZIP, and open Bunny Must Randomize v1.0.1.exe. Select your installed copy of the supported Steam release and click Validate Folder. Requires 64-bit Windows 10 or 11.
 
 Supported edition: Platine Dispositif's Windows game, published by Rockin' Android on Steam (app 250660). It went on sale in September 2013 and was retired on July 31, 2019. Existing owners can reinstall it from their Steam library.
 

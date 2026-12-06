@@ -12,7 +12,7 @@ import random
 import struct
 from pathlib import Path
 from entrance_catalog import build_catalog, landing, OPPOSITE
-from game_map_assets import crypt_room
+from game_map_assets import ROOM_CACHE, crypt_room
 from bmd_logic.data import ITEMS
 from bmd_logic.rules import compile_rule
 from bmd_logic.local import Inventory
@@ -453,7 +453,7 @@ def generate(seed, mode, easy=True, vanilla_items=False):
 
 @functools.lru_cache(maxsize=174)
 def _room_tiles(room_id):
-    raw=crypt_room((Path(__file__).parent/'assets'/'maps'/f'map{room_id:03}.dat').read_bytes(),room_id)
+    raw=crypt_room((ROOM_CACHE/f'map{room_id:03}.dat').read_bytes(),room_id)
     width,height=struct.unpack_from('<2I',raw,4)
     return struct.unpack_from(f'<{width*height}I',raw,128)
 

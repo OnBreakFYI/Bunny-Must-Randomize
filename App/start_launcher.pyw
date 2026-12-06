@@ -20,7 +20,7 @@ try:
 except Exception as exc:
     import ctypes
     ctypes.windll.user32.MessageBoxW(None,str(exc)+'\nExtract the complete ZIP into a writable folder, '
-                                   'with App beside Bunny Must Randomize v1.0.exe. Keep your existing Data folder.',
+                                   'with App beside Bunny Must Randomize v1.0.1.exe. Keep your existing Data folder.',
                                    'Bunny Must Die Randomizer',0x10)
     raise SystemExit(1)
 sys.stdout = sys.stderr = stream
@@ -36,9 +36,9 @@ sys.excepthook = error
 threading.excepthook = lambda args: error(args.exc_type, args.exc_value, args.exc_traceback)
 try:
     import BMD_Randomizer as app
-    if not all(path.exists() for path in (app.MAPPING_PATH,app.MAP_TEMPLATE_DIR)):
+    if not all(path.exists() for path in (app.MAPPING_PATH,app.ASSET_DIR/'map-sha256.txt')):
         raise FileNotFoundError('Required game-mapping assets are missing. Extract the complete client ZIP again, '
-                                'keeping App beside Bunny Must Randomize v1.0.exe and preserving your Data folder.')
+                                'keeping App beside Bunny Must Randomize v1.0.1.exe and preserving your Data folder.')
     app.Launcher().mainloop()
 except Exception:
     error(*sys.exc_info())

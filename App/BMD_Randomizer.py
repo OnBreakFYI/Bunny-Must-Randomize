@@ -19,7 +19,7 @@ from launcher_widgets import seed_row, option_row, status_line
 from tkinter import filedialog, messagebox, ttk
 
 APP_NAME = "Bunny Must Randomize"
-VERSION = "1.0"
+VERSION = "1.0.1"
 APWORLD_VERSION = "1.0.0"
 TESTED_AP_VERSION = "0.6.7"
 SUPPORTED_EXE_SHA256 = "ec7e58bb26c4312ef7e9ea196e5026e3e46b51add4e5a02355267bb542b5a5a9"
@@ -29,7 +29,7 @@ APP_DIR = Path(__file__).resolve().parent
 from install_layout import layout, migrate_legacy
 INSTALL_DIR, BASE_DIR = layout(APP_DIR)
 ASSET_DIR = APP_DIR / "assets"
-MAP_TEMPLATE_DIR = ASSET_DIR / "maps"
+from game_map_assets import ROOM_CACHE as MAP_TEMPLATE_DIR, prepare_room_files
 MAPPING_PATH = ASSET_DIR / "bunny_mapping.json"
 RUNTIME_DIR = BASE_DIR / "Runtime"
 OVERRIDE_DIR = RUNTIME_DIR / "bmddat"
@@ -573,7 +573,8 @@ def validate_game_folder(folder: Path) -> tuple[bool, str]:
             f"Found:\n{digest}\n\n"
             "This build intentionally refuses to patch unknown EXEs."
         )
-    return True, "Game folder looks good."
+    prepare_room_files(folder, MAP_TEMPLATE_DIR)
+    return True, "Game folder and room data verified."
 
 
 def patch_runtime_exe(exe_path: Path, mode='Local') -> None:
@@ -750,6 +751,7 @@ def setup_runtime(game_folder: Path, mode='Local') -> None:
 
 
 def prepare_runtime(game_folder, mode):
+    prepare_room_files(game_folder, MAP_TEMPLATE_DIR)
     exe = RUNTIME_DIR / "bunnymustdie_rando.exe"
     missing = [n for n in REQUIRED_GAME_FILES[1:] if not (RUNTIME_DIR / n).exists()]
     if not exe.exists() or missing:
@@ -1345,6 +1347,12 @@ class LauncherBase(tk.Tk):
             typed=(typed+event.char.lower())[-5:]
             if typed=='debug' and self.entrance_page is None:
                 notebook.add(debug)
+                try:
+                    ok, msg = validate_game_folder(self.game_path())
+                    if not ok: raise ValueError(msg)
+                except (OSError, ValueError, RuntimeError) as exc:
+                    messagebox.showerror(APP_NAME, str(exc))
+                    return
                 self._build_entrance_test_ui(notebook)
         self.bind_all('<KeyPress>',reveal_tools,add='+')
 
@@ -2536,7 +2544,7 @@ class Launcher(BossRushMixin, EntranceTestMixin, NetworkMixin, LauncherBase):
 
 
 if __name__ == "__main__":
-    required_assets=[MAPPING_PATH,MAP_TEMPLATE_DIR]
+    required_assets=[MAPPING_PATH,ASSET_DIR / "map-sha256.txt"]
     if not all(p.exists() for p in required_assets):
         messagebox.showerror(APP_NAME,"Required assets are missing. Keep the assets folder next to this script.")
         raise SystemExit(1)

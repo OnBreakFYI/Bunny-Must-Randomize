@@ -12,14 +12,14 @@
 
 The [v1.0 source snapshot](https://github.com/OnBreakFYI/Bunny-Must-Randomize/tree/6a56bb4737491ff38e6e8529eea073e6237de3cd) contains the launcher and APWorld sources corresponding to the published Windows ZIP. The root LICENSE covers the project’s original code. New packages include a copy of that license with the launcher and inside the APWorld.
 
-The v1.0 release uses Python with Tk, websockets 13.1 and certifi 2026.7.22. The Windows ZIP includes the private Python runtime and its dependency notices. The original game executable comes from the player's installation. Room template files used by this release are listed by checksum in [tools/map-sha256.txt](tools/map-sha256.txt).
+The v1.0 release uses Python with Tk, websockets 13.1 and certifi 2026.7.22. The Windows ZIP includes the private Python runtime and its dependency notices. The original game executable comes from the player's installation. Room template files used by this release are listed by checksum in [App/assets/map-sha256.txt](App/assets/map-sha256.txt).
 
 ## Work from source
 
-Run these commands from the repository root using Python 3. The first command copies and verifies the release's room templates from a downloaded v1.0 ZIP into your checkout. The second builds the installable APWorld directly from its browsable source.
+Run these commands from the repository root using Python 3. The first command extracts and verifies the rooms from your installed Steam game into a private cache. The second builds the installable APWorld directly from its browsable source.
 
 ```text
-python tools/release_inputs.py maps path/to/Bunny_Must_Randomize_v1.0.zip
+python tools/release_inputs.py maps "path/to/Steam/steamapps/common/Bunny Must Die"
 python tools/release_inputs.py apworld
 cd App
 python -m unittest discover -s tests

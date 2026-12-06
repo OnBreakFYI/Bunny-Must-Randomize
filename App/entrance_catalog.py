@@ -4,7 +4,7 @@ from functools import lru_cache
 import json
 import struct
 from pathlib import Path
-from game_map_assets import crypt_room
+from game_map_assets import ROOM_CACHE, crypt_room
 
 DIRECTIONS = {1:'Right', 2:'Right', 3:'Right', 4:'Down', 5:'Left', 6:'Left', 7:'Left', 8:'Up'}
 OPPOSITE = {'Right':'Left', 'Left':'Right', 'Down':'Up', 'Up':'Down'}
@@ -22,7 +22,7 @@ def build_catalog(directory=None):
 
 @lru_cache(maxsize=1)
 def _bundled_catalog():
-    return _read_catalog(Path(__file__).parent/'assets'/'maps')
+    return _read_catalog(ROOM_CACHE)
 
 
 def _read_catalog(directory):

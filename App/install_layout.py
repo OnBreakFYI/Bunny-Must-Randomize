@@ -14,7 +14,7 @@ LEGACY_APP = ('BMD_Randomizer.py','ap_client.py','ap_names.py','ap_offline.py','
 def layout(source):
     app = Path(source).resolve()
     portable = app.name == 'App' and any((app.parent/name).is_file() for name in
-                                         ('Bunny Must Randomize v1.0.exe', 'BMD_Randomizer.exe'))
+                                         ('Bunny Must Randomize v1.0.1.exe', 'Bunny Must Randomize v1.0.exe', 'BMD_Randomizer.exe'))
     install = app.parent if portable else app
     return install, install/'Data' if portable else install
 

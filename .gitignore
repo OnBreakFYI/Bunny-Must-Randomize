@@ -3,6 +3,7 @@ __pycache__/
 /Data/
 /App/Data/
 /App/Runtime/
+/App/RoomCache/
 /App/Python/
 /App/assets/maps/
 /APWorld/*.apworld

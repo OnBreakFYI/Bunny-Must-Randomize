@@ -8,6 +8,11 @@ import struct
 from pathlib import Path
 
 
+from install_layout import layout
+
+ROOM_CACHE = layout(Path(__file__).resolve().parent)[1] / "RoomCache"
+
+
 class MapAssetError(ValueError):
     pass
 
@@ -106,3 +111,31 @@ def extract_maps(folder, cache):
     for name,data in [('map_texture.png',art),('rooms.json',json.dumps(rooms).encode())]:
         path=cache/name;tmp=path.with_suffix(path.suffix+'.tmp');tmp.write_bytes(data);tmp.replace(path)
     return rooms, cache/'map_texture.png', hashlib.sha256(art).hexdigest()
+
+
+def prepare_room_files(game_folder, destination):
+    """Populate or repair the private cache from the supported Steam install."""
+    from tempfile import TemporaryDirectory
+
+    manifest = Path(__file__).with_name('assets') / 'map-sha256.txt'
+    checks = [line.split() for line in manifest.read_text(encoding='ascii').splitlines()]
+    destination = Path(destination)
+    missing = []
+    for digest, name in checks:
+        path = destination / name
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            missing.append((digest, name))
+    if not missing:
+        return
+
+    archive = MapArchive(Path(game_folder) / 'bmddat.dat')
+    destination.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=destination) as staging:
+        for digest, name in missing:
+            room = archive.read(name)
+            if hashlib.sha256(room).hexdigest() != digest:
+                raise MapAssetError(f'{name} does not match the supported Steam edition. '
+                                    'Verify the installed game files in Steam and select its folder again.')
+            (Path(staging) / name).write_bytes(room)
+        for _, name in missing:
+            (Path(staging) / name).replace(destination / name)

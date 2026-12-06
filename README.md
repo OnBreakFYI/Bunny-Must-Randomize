@@ -4,7 +4,7 @@ Play *Bunny Must Die! Chelsea and the 7 Devils* with shuffled items and entrance
 
 ## Start here
 
-Download the [Windows release](https://bunny.onbreak.fyi/), extract the entire ZIP, and open **Bunny Must Randomize v1.0.exe**. Select your installed copy of the supported Steam release and click **Validate Folder**. Requires 64-bit Windows 10 or 11.
+Download the [Windows release](https://bunny.onbreak.fyi/), extract the entire ZIP, and open **Bunny Must Randomize v1.0.1.exe**. Select your installed copy of the supported Steam release and click **Validate Folder**. Requires 64-bit Windows 10 or 11.
 
 **Which edition do I need?** This integration supports Platine Dispositif’s Windows game as published by Rockin’ Android on Steam (app 250660). It went on sale in September 2013 and was retired from the Steam store on July 31, 2019. Existing Steam owners can reinstall it from their library. The launcher checks the executable for this edition. [Publisher’s release and retirement announcements](https://store.steampowered.com/oldnews/?appids=250660&feed=steam_community_announcements)
 
@@ -42,4 +42,4 @@ Simon designed the randomizer, documented the room, exit and pickup requirements
 
 For help or to report a bug, post in the Archipelago support channel or join the [Bunny Must Randomize project Discord](https://discord.gg/qRbbNwkABf). For bug reports, include the release version, seed, campaign, options and the room or entrance where the behavior occurred.
 
-[Browse the source and build instructions](BUILDING.md). The [MIT license](LICENSE) covers the project's original code. The game and game-derived assets belong to their respective owners. The original v1.0 Windows download includes 174 game-derived room templates in `App/assets/maps`. The standalone APWorld contains Python, metadata and documentation. Python, Tcl/Tk, websockets, certifi and Archipelago retain their own licenses. [Python](https://www.python.org/) · [Tcl/Tk](https://www.tcl-lang.org/) · [websockets](https://github.com/python-websockets/websockets) · [certifi](https://github.com/certifi/python-certifi) · [Archipelago](https://github.com/ArchipelagoMW/Archipelago)
+[Browse the source and build instructions](BUILDING.md). The [MIT license](LICENSE) covers the project's original code. The game and game-derived assets belong to their respective owners. The launcher reads the room files from your installed Steam copy when you validate the folder or start a game. The standalone APWorld contains Python, metadata and documentation. Python, Tcl/Tk, websockets, certifi and Archipelago retain their own licenses. [Python](https://www.python.org/) · [Tcl/Tk](https://www.tcl-lang.org/) · [websockets](https://github.com/python-websockets/websockets) · [certifi](https://github.com/certifi/python-certifi) · [Archipelago](https://github.com/ArchipelagoMW/Archipelago)
